@@ -36,6 +36,15 @@ yarn-error.log*
 # vercel
 .vercel
 
+# data cache and large files
+data/.cache/
+data/breeds.db
+storage/
+
+# AI/IDE configuration (local development tooling)
+.agents/
+.cursor/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
