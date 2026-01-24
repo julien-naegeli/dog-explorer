@@ -1,0 +1,97 @@
+{
+  "wagwalking": {
+    "id": "wagwalking",
+    "breeds": [
+      {
+        "slug": "labrador-retriever",
+        "name": "Labrador Retriever",
+        "scraped": false,
+        "dataPoints": {
+          "size": true,
+          "exercise": true,
+          "shedding": true,
+          "grooming": true,
+          "trainability": true,
+          "coat_length": true,
+          "life_expectancy_years": true
+        }
+      },
+      {
+        "slug": "german-shepherd",
+        "name": "German Shepherd Dog",
+        "scraped": false,
+        "dataPoints": {
+          "size": true,
+          "exercise": true,
+          "shedding": true
+        }
+      },
+      {
+        "slug": "border-collie",
+        "name": "Border Collie",
+        "scraped": false,
+        "dataPoints": {
+          "size": true,
+          "exercise": true,
+          "trainability": true
+        }
+      }
+    ]
+  },
+  "akc": {
+    "id": "akc",
+    "breeds": [
+      {
+        "slug": "labrador-retriever",
+        "name": "Labrador Retriever",
+        "scraped": true,
+        "dataPoints": {
+          "size": true,
+          "exercise": true,
+          "shedding": true,
+          "grooming": true,
+          "trainability": true,
+          "coat_length": true,
+          "life_expectancy_years": true
+        }
+      },
+      {
+        "slug": "golden-retriever",
+        "name": "Golden Retriever",
+        "scraped": false,
+        "dataPoints": {
+          "size": true,
+          "exercise": true,
+          "shedding": true,
+          "life_expectancy_years": true
+        }
+      }
+    ]
+  },
+  "gooddog": {
+    "id": "gooddog",
+    "breeds": [
+      {
+        "slug": "french-bulldog",
+        "name": "French Bulldog",
+        "scraped": true,
+        "dataPoints": {
+          "size": true,
+          "exercise": true,
+          "shedding": true,
+          "trainability": true
+        }
+      },
+      {
+        "slug": "poodle-standard",
+        "name": "Poodle (Standard)",
+        "scraped": false,
+        "dataPoints": {
+          "size": true,
+          "grooming": true,
+          "trainability": true
+        }
+      }
+    ]
+  }
+}

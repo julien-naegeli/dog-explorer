@@ -1,0 +1,12 @@
+[
+  { "id": "wagwalking", "name": "WagWalking", "url": "https://wagwalking.com/breed" },
+  { "id": "gooddog", "name": "Good Dog", "url": "https://www.gooddog.com/breeds/" },
+  { "id": "akc", "name": "AKC", "url": "https://www.akc.org/dog-breeds/" },
+  { "id": "purina", "name": "Purina UK", "url": "https://www.purina.co.uk/find-a-pet/dog-breeds" },
+  { "id": "kennelclub", "name": "The Kennel Club", "url": "https://www.thekennelclub.org.uk/search/breeds-a-to-z/" },
+  { "id": "chewy", "name": "Chewy", "url": "https://www.chewy.com/education/dog-breeds" },
+  { "id": "dogtime", "name": "DogTime", "url": "https://dogtime.com/dog-breeds" },
+  { "id": "dogell", "name": "Dogell", "url": "https://dogell.com/dog-breeds/" }
+]
+
+

@@ -1,103 +1,215 @@
-import Image from "next/image";
+'use client';
+
+import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
+import { useSearchParams, useRouter } from 'next/navigation';
+import { Card, CardContent } from "@/components/ui/card";
+import { BreedTable } from "@/components/breed/table";
+import { BreedFilters, type FilterValues } from "@/components/breed/filters";
+
+interface BreedData {
+  id: number;
+  name: string;
+  slug: string;
+  size: string | null;
+  exercise: number | null;
+  shedding: number | null;
+  grooming: number | null;
+  trainability: number | null;
+  coat_length: string | null;
+  life_expectancy_min: number | null;
+  life_expectancy_max: number | null;
+  images: string | null;
+}
+
+interface ApiResponse {
+  breeds: BreedData[];
+  totalCount: number;
+  currentPage: number;
+  pageSize: number;
+  totalPages: number;
+  filters: FilterValues;
+}
+
+// Helper to parse a range param from URL
+function parseRange(param: string | null, defaultMin: number, defaultMax: number): [number, number] {
+  if (!param) return [defaultMin, defaultMax];
+  const parts = param.split(',');
+  if (parts.length !== 2) return [defaultMin, defaultMax];
+  const min = parseInt(parts[0], 10);
+  const max = parseInt(parts[1], 10);
+  if (isNaN(min) || isNaN(max)) return [defaultMin, defaultMax];
+  return [min, max];
+}
+
+// Helper to serialize filters to URL params (only non-default values)
+function filtersToParams(filters: FilterValues, page: number): URLSearchParams {
+  const params = new URLSearchParams();
+  
+  if (filters.search) params.set('search', filters.search);
+  if (filters.size !== 'all') params.set('size', filters.size);
+  if (filters.coat_length !== 'all') params.set('coat_length', filters.coat_length);
+  
+  // Only set range params if they differ from defaults
+  if (filters.exercise[0] !== 1 || filters.exercise[1] !== 5) {
+    params.set('exercise', `${filters.exercise[0]},${filters.exercise[1]}`);
+  }
+  if (filters.shedding[0] !== 1 || filters.shedding[1] !== 5) {
+    params.set('shedding', `${filters.shedding[0]},${filters.shedding[1]}`);
+  }
+  if (filters.grooming[0] !== 1 || filters.grooming[1] !== 5) {
+    params.set('grooming', `${filters.grooming[0]},${filters.grooming[1]}`);
+  }
+  if (filters.trainability[0] !== 1 || filters.trainability[1] !== 5) {
+    params.set('trainability', `${filters.trainability[0]},${filters.trainability[1]}`);
+  }
+  if (filters.life_expectancy[0] !== 5 || filters.life_expectancy[1] !== 20) {
+    params.set('lifespan', `${filters.life_expectancy[0]},${filters.life_expectancy[1]}`);
+  }
+  
+  if (page > 1) params.set('page', page.toString());
+  
+  return params;
+}
 
 export default function Home() {
-  return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+  const router = useRouter();
+  const searchParams = useSearchParams();
+  
+  const [breeds, setBreeds] = useState<BreedData[]>([]);
+  const [totalCount, setTotalCount] = useState(0);
+  const [isLoading, setIsLoading] = useState(true);
+  const debounceRef = useRef<NodeJS.Timeout | null>(null);
+  const pageSize = 20;
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
+  // Parse filters from URL search params
+  const filters = useMemo<FilterValues>(() => ({
+    search: searchParams.get('search') || '',
+    size: searchParams.get('size') || 'all',
+    coat_length: searchParams.get('coat_length') || 'all',
+    exercise: parseRange(searchParams.get('exercise'), 1, 5),
+    shedding: parseRange(searchParams.get('shedding'), 1, 5),
+    grooming: parseRange(searchParams.get('grooming'), 1, 5),
+    trainability: parseRange(searchParams.get('trainability'), 1, 5),
+    life_expectancy: parseRange(searchParams.get('lifespan'), 5, 20),
+  }), [searchParams]);
+
+  const currentPage = useMemo(() => {
+    const page = parseInt(searchParams.get('page') || '1', 10);
+    return isNaN(page) || page < 1 ? 1 : page;
+  }, [searchParams]);
+
+  // Fetch breeds based on current URL params
+  const fetchBreeds = useCallback(async () => {
+    setIsLoading(true);
+    
+    try {
+      const apiParams = new URLSearchParams({
+        page: currentPage.toString(),
+        pageSize: pageSize.toString(),
+        search: filters.search,
+        size: filters.size,
+        coat_length: filters.coat_length,
+        exercise_min: filters.exercise[0].toString(),
+        exercise_max: filters.exercise[1].toString(),
+        shedding_min: filters.shedding[0].toString(),
+        shedding_max: filters.shedding[1].toString(),
+        grooming_min: filters.grooming[0].toString(),
+        grooming_max: filters.grooming[1].toString(),
+        trainability_min: filters.trainability[0].toString(),
+        trainability_max: filters.trainability[1].toString(),
+        lifespan_min: filters.life_expectancy[0].toString(),
+        lifespan_max: filters.life_expectancy[1].toString(),
+      });
+
+      const response = await fetch(`/api/breeds?${apiParams}`);
+      if (!response.ok) {
+        throw new Error('Failed to fetch breeds');
+      }
+
+      const data: ApiResponse = await response.json();
+      setBreeds(data.breeds);
+      setTotalCount(data.totalCount);
+    } catch (error) {
+      console.error('Error fetching breeds:', error);
+      setBreeds([]);
+      setTotalCount(0);
+    } finally {
+      setIsLoading(false);
+    }
+  }, [filters, currentPage, pageSize]);
+
+  // Update URL when filters change
+  const updateUrl = useCallback((newFilters: FilterValues, page: number) => {
+    const params = filtersToParams(newFilters, page);
+    const queryString = params.toString();
+    router.push(queryString ? `?${queryString}` : '/', { scroll: false });
+  }, [router]);
+
+  // Handle filter changes with debouncing for search
+  const handleFiltersChange = useCallback((newFilters: FilterValues) => {
+    // Clear existing debounce timer
+    if (debounceRef.current) {
+      clearTimeout(debounceRef.current);
+    }
+    
+    // Debounce search input, immediate for other filters
+    const isSearchChange = newFilters.search !== filters.search;
+    const delay = isSearchChange ? 300 : 0;
+    
+    debounceRef.current = setTimeout(() => {
+      updateUrl(newFilters, 1); // Reset to page 1 on filter change
+    }, delay);
+  }, [filters.search, updateUrl]);
+
+  const handlePageChange = useCallback((page: number) => {
+    updateUrl(filters, page);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, [filters, updateUrl]);
+
+  const handleReset = useCallback(() => {
+    router.push('/', { scroll: false });
+  }, [router]);
+
+  // Fetch breeds when URL params change
+  useEffect(() => {
+    fetchBreeds();
+  }, [fetchBreeds]);
+
+  // Cleanup debounce timer on unmount
+  useEffect(() => {
+    return () => {
+      if (debounceRef.current) {
+        clearTimeout(debounceRef.current);
+      }
+    };
+  }, []);
+
+  return (
+    <main className="container mx-auto px-6 py-8">
+      {/* Results Table with Integrated Filters */}
+      <Card>
+        <CardContent className="p-6">
+          {/* Inline Filters */}
+          <BreedFilters
+            filters={filters}
+            onFiltersChange={handleFiltersChange}
+            onReset={handleReset}
+            isLoading={isLoading}
+          />
+          
+          {/* Table */}
+          <div className="pt-4">
+            <BreedTable
+              breeds={breeds}
+              totalCount={totalCount}
+              currentPage={currentPage}
+              pageSize={pageSize}
+              onPageChange={handlePageChange}
+              isLoading={isLoading}
             />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+          </div>
+        </CardContent>
+      </Card>
+    </main>
   );
 }

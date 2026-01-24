@@ -1,0 +1,172 @@
+[
+  {
+    "slug": "labrador-retriever",
+    "name": "Labrador Retriever",
+    "size": "large",
+    "exercise": 5,
+    "shedding": 4,
+    "grooming": 2,
+    "trainability": 5,
+    "coat_length": "short",
+    "life_expectancy_years": [11, 13],
+    "sources": [
+      "https://www.akc.org/dog-breeds/labrador-retriever/"
+    ]
+  },
+  {
+    "slug": "german-shepherd",
+    "name": "German Shepherd Dog",
+    "size": "large",
+    "exercise": 5,
+    "shedding": 5,
+    "grooming": 3,
+    "trainability": 5,
+    "coat_length": "medium",
+    "life_expectancy_years": [9, 13],
+    "sources": [
+      "https://www.akc.org/dog-breeds/german-shepherd-dog/"
+    ]
+  },
+  {
+    "slug": "golden-retriever",
+    "name": "Golden Retriever",
+    "size": "large",
+    "exercise": 5,
+    "shedding": 4,
+    "grooming": 3,
+    "trainability": 5,
+    "coat_length": "long",
+    "life_expectancy_years": [10, 12],
+    "sources": [
+      "https://www.akc.org/dog-breeds/golden-retriever/"
+    ]
+  },
+  {
+    "slug": "french-bulldog",
+    "name": "French Bulldog",
+    "size": "small",
+    "exercise": 2,
+    "shedding": 2,
+    "grooming": 2,
+    "trainability": 3,
+    "coat_length": "short",
+    "life_expectancy_years": [10, 12],
+    "sources": [
+      "https://www.akc.org/dog-breeds/french-bulldog/"
+    ]
+  },
+  {
+    "slug": "poodle-standard",
+    "name": "Poodle (Standard)",
+    "size": "large",
+    "exercise": 4,
+    "shedding": 1,
+    "grooming": 5,
+    "trainability": 5,
+    "coat_length": "long",
+    "life_expectancy_years": [12, 15],
+    "sources": [
+      "https://www.akc.org/dog-breeds/poodle-standard/"
+    ]
+  },
+  {
+    "slug": "chihuahua",
+    "name": "Chihuahua",
+    "size": "toy",
+    "exercise": 2,
+    "shedding": 2,
+    "grooming": 2,
+    "trainability": 3,
+    "coat_length": "short",
+    "life_expectancy_years": [14, 16],
+    "sources": [
+      "https://www.akc.org/dog-breeds/chihuahua/"
+    ]
+  },
+  {
+    "slug": "siberian-husky",
+    "name": "Siberian Husky",
+    "size": "medium",
+    "exercise": 5,
+    "shedding": 5,
+    "grooming": 3,
+    "trainability": 3,
+    "coat_length": "double",
+    "life_expectancy_years": [12, 14],
+    "sources": [
+      "https://www.akc.org/dog-breeds/siberian-husky/"
+    ]
+  },
+  {
+    "slug": "border-collie",
+    "name": "Border Collie",
+    "size": "medium",
+    "exercise": 5,
+    "shedding": 3,
+    "grooming": 3,
+    "trainability": 5,
+    "coat_length": "medium",
+    "life_expectancy_years": [12, 15],
+    "sources": [
+      "https://www.akc.org/dog-breeds/border-collie/"
+    ]
+  },
+  {
+    "slug": "shih-tzu",
+    "name": "Shih Tzu",
+    "size": "small",
+    "exercise": 2,
+    "shedding": 2,
+    "grooming": 5,
+    "trainability": 3,
+    "coat_length": "long",
+    "life_expectancy_years": [10, 16],
+    "sources": [
+      "https://www.akc.org/dog-breeds/shih-tzu/"
+    ]
+  },
+  {
+    "slug": "great-dane",
+    "name": "Great Dane",
+    "size": "giant",
+    "exercise": 3,
+    "shedding": 2,
+    "grooming": 2,
+    "trainability": 3,
+    "coat_length": "short",
+    "life_expectancy_years": [7, 10],
+    "sources": [
+      "https://www.akc.org/dog-breeds/great-dane/"
+    ]
+  },
+  {
+    "slug": "basenji",
+    "name": "Basenji",
+    "size": "small",
+    "exercise": 4,
+    "shedding": 1,
+    "grooming": 1,
+    "trainability": 3,
+    "coat_length": "short",
+    "life_expectancy_years": [13, 14],
+    "sources": [
+      "https://www.akc.org/dog-breeds/basenji/"
+    ]
+  },
+  {
+    "slug": "afghan-hound",
+    "name": "Afghan Hound",
+    "size": "large",
+    "exercise": 4,
+    "shedding": 2,
+    "grooming": 5,
+    "trainability": 2,
+    "coat_length": "long",
+    "life_expectancy_years": [12, 18],
+    "sources": [
+      "https://www.akc.org/dog-breeds/afghan-hound/"
+    ]
+  }
+]
+
+

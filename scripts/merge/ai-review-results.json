@@ -1,0 +1,7880 @@
+[
+  {
+    "match": {
+      "name1": "Australian Cattle Dog",
+      "source1": "akc_breeds",
+      "id1": 634,
+      "name2": "Australian Stumpy Tail Cattle Dog",
+      "source2": "akc_breeds",
+      "id2": 637,
+      "similarity": 0.5258620689655172
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Bouvier des Ardennes",
+      "source1": "akc_breeds",
+      "id1": 656,
+      "name2": "Bouvier des Flandres",
+      "source2": "akc_breeds",
+      "id2": 657,
+      "similarity": 0.5552631578947368
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Cocker Spaniel",
+      "source1": "akc_breeds",
+      "id1": 687,
+      "name2": "English Cocker Spaniel",
+      "source2": "akc_breeds",
+      "id2": 703,
+      "similarity": 0.6575757575757575
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Flat-Coated Retriever",
+      "source1": "akc_breeds",
+      "id1": 712,
+      "name2": "Curly-Coated Retriever",
+      "source2": "akc_breeds",
+      "id2": 691,
+      "similarity": 0.5818181818181818
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Wirehaired Pointer",
+      "source1": "akc_breeds",
+      "id1": 720,
+      "name2": "Slovakian Wirehaired Pointer",
+      "source2": "akc_breeds",
+      "id2": 807,
+      "similarity": 0.575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Petit Basset Griffon Vendéen",
+      "source1": "akc_breeds",
+      "id1": 771,
+      "name2": "Grand Basset Griffon Vendéen",
+      "source2": "akc_breeds",
+      "id2": 724,
+      "similarity": 0.6644444444444444
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Portuguese Podengo",
+      "source1": "akc_breeds",
+      "id1": 779,
+      "name2": "Portuguese Podengo Pequeno",
+      "source2": "akc_breeds",
+      "id2": 780,
+      "similarity": 0.6743589743589743
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Romanian Mioritic Shepherd Dog",
+      "source1": "akc_breeds",
+      "id1": 793,
+      "name2": "Romanian Carpathian Shepherd",
+      "source2": "akc_breeds",
+      "id2": 792,
+      "similarity": 0.5642857142857143
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Bulldog",
+      "source1": "dogell_breeds",
+      "id1": 5,
+      "name2": "French Bulldog",
+      "source2": "akc_breeds",
+      "id2": 713,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Poodle",
+      "source1": "dogell_breeds",
+      "id1": 8,
+      "name2": "Toy Poodle",
+      "source2": "chewy_breeds",
+      "id2": 656,
+      "similarity": 0.53
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "American Cocker Spaniel",
+      "source1": "dogell_breeds",
+      "id1": 32,
+      "name2": "American Water Spaniel",
+      "source2": "akc_breeds",
+      "id2": 631,
+      "similarity": 0.5978260869565217
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Shar-Pei",
+      "source1": "dogell_breeds",
+      "id1": 63,
+      "name2": "Chinese Shar-Pei",
+      "source2": "akc_breeds",
+      "id2": 682,
+      "similarity": 0.6166666666666666
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Toy Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 112,
+      "name2": "Smooth Fox Terrier",
+      "source2": "chewy_breeds",
+      "id2": 647,
+      "similarity": 0.5666666666666667
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 112,
+      "name2": "Wire Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 99,
+      "similarity": 0.575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Miniature Bull Terrier",
+      "source1": "dogell_breeds",
+      "id1": 116,
+      "name2": "Bull Terrier",
+      "source2": "chewy_breeds",
+      "id2": 541,
+      "similarity": 0.6303030303030303
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Parson Russell Terrier",
+      "source1": "dogell_breeds",
+      "id1": 119,
+      "name2": "Jack Russell Terrier",
+      "source2": "chewy_breeds",
+      "id2": 592,
+      "similarity": 0.5818181818181818
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "American Hairless Terrier",
+      "source1": "dogell_breeds",
+      "id1": 127,
+      "name2": "American Staffordshire Terrier",
+      "source2": "chewy_breeds",
+      "id2": 508,
+      "similarity": 0.5399999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Toy Spaniel",
+      "source1": "dogell_breeds",
+      "id1": 134,
+      "name2": "English Cocker Spaniel",
+      "source2": "akc_breeds",
+      "id2": 703,
+      "similarity": 0.5818181818181818
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Toy Spaniel",
+      "source1": "dogell_breeds",
+      "id1": 134,
+      "name2": "English Springer Spaniel",
+      "source2": "akc_breeds",
+      "id2": 705,
+      "similarity": 0.55
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Bergamasco",
+      "source1": "dogell_breeds",
+      "id1": 182,
+      "name2": "Bergamasco Sheepdog",
+      "source2": "akc_breeds",
+      "id2": 647,
+      "similarity": 0.5078947368421053
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Cirneco dell’Etna",
+      "source1": "dogell_breeds",
+      "id1": 183,
+      "name2": "Cirneco dell'Etna",
+      "source2": "akc_breeds",
+      "id2": 685,
+      "similarity": 0.5156862745098039
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Burgos Pointer",
+      "source1": "dogell_breeds",
+      "id1": 198,
+      "name2": "Pointer",
+      "source2": "akc_breeds",
+      "id2": 772,
+      "similarity": 0.5115384615384615
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Roughhaired Pointer",
+      "source1": "dogell_breeds",
+      "id1": 209,
+      "name2": "German Longhaired Pointer",
+      "source2": "akc_breeds",
+      "id2": 715,
+      "similarity": 0.6153846153846154
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Roughhaired Pointer",
+      "source1": "dogell_breeds",
+      "id1": 209,
+      "name2": "German Shorthaired Pointer",
+      "source2": "akc_breeds",
+      "id2": 718,
+      "similarity": 0.5923076923076923
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Roughhaired Pointer",
+      "source1": "dogell_breeds",
+      "id1": 209,
+      "name2": "German Wirehaired Pointer",
+      "source2": "akc_breeds",
+      "id2": 720,
+      "similarity": 0.5923076923076923
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Belgian Shepherd Laekenois",
+      "source1": "dogell_breeds",
+      "id1": 211,
+      "name2": "Belgian Laekenois",
+      "source2": "akc_breeds",
+      "id2": 644,
+      "similarity": 0.6586666666666666
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Miniature Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 239,
+      "name2": "Smooth Fox Terrier",
+      "source2": "chewy_breeds",
+      "id2": 647,
+      "similarity": 0.5357142857142857
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Miniature Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 239,
+      "name2": "Wire Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 99,
+      "similarity": 0.5642857142857143
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Miniature Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 239,
+      "name2": "Toy Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 112,
+      "similarity": 0.5357142857142857
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Miniature Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 239,
+      "name2": "Miniature Bull Terrier",
+      "source2": "dogell_breeds",
+      "id2": 116,
+      "similarity": 0.5954545454545455
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Tweed Water Spaniel",
+      "source1": "dogell_breeds",
+      "id1": 244,
+      "name2": "American Water Spaniel",
+      "source2": "akc_breeds",
+      "id2": 631,
+      "similarity": 0.5545454545454546
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Tweed Water Spaniel",
+      "source1": "dogell_breeds",
+      "id1": 244,
+      "name2": "Irish Water Spaniel",
+      "source2": "akc_breeds",
+      "id2": 735,
+      "similarity": 0.5710526315789474
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Braque du Puy",
+      "source1": "dogell_breeds",
+      "id1": 247,
+      "name2": "Braque du Bourbonnais",
+      "source2": "akc_breeds",
+      "id2": 661,
+      "similarity": 0.515
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Polish Tatra Sheepdog",
+      "source1": "dogell_breeds",
+      "id1": 265,
+      "name2": "Polish Lowland Sheepdog",
+      "source2": "akc_breeds",
+      "id2": 773,
+      "similarity": 0.5717391304347825
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Braque Francais",
+      "source1": "dogell_breeds",
+      "id1": 280,
+      "name2": "Braque Francais Pyrenean",
+      "source2": "akc_breeds",
+      "id2": 662,
+      "similarity": 0.6492753623188405
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Blue Paul Terrier",
+      "source1": "dogell_breeds",
+      "id1": 282,
+      "name2": "Kerry Blue Terrier",
+      "source2": "chewy_breeds",
+      "id2": 595,
+      "similarity": 0.5166666666666666
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Old German Shepherd Dog",
+      "source1": "dogell_breeds",
+      "id1": 283,
+      "name2": "German Shepherd Dog",
+      "source2": "akc_breeds",
+      "id2": 717,
+      "similarity": 0.7035087719298245
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Miniature Shar Pei",
+      "source1": "dogell_breeds",
+      "id1": 285,
+      "name2": "Chinese Shar-Pei",
+      "source2": "akc_breeds",
+      "id2": 682,
+      "similarity": 0.5333333333333333
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Miniature Shar Pei",
+      "source1": "dogell_breeds",
+      "id1": 285,
+      "name2": "Shar-Pei",
+      "source2": "dogell_breeds",
+      "id2": 63,
+      "similarity": 0.6
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Old English Terrier",
+      "source1": "dogell_breeds",
+      "id1": 294,
+      "name2": "Old English Sheepdog",
+      "source2": "akc_breeds",
+      "id2": 767,
+      "similarity": 0.5449999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Manchester Terrier",
+      "source1": "dogell_breeds",
+      "id1": 310,
+      "name2": "Manchester Terrier",
+      "source2": "chewy_breeds",
+      "id2": 607,
+      "similarity": 0.712121212121212
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Toy Manchester Terrier",
+      "source1": "dogell_breeds",
+      "id1": 310,
+      "name2": "Toy Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 112,
+      "similarity": 0.5136363636363636
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Grand Anglo-Français Blanc et Orange",
+      "source1": "dogell_breeds",
+      "id1": 319,
+      "name2": "Grand Anglo-Français Tricolore",
+      "source2": "dogell_breeds",
+      "id2": 307,
+      "similarity": 0.5029411764705882
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "French Brittany",
+      "source1": "dogell_breeds",
+      "id1": 336,
+      "name2": "Brittany",
+      "source2": "akc_breeds",
+      "id2": 665,
+      "similarity": 0.51
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Rampur Greyhound",
+      "source1": "dogell_breeds",
+      "id1": 346,
+      "name2": "Greyhound",
+      "source2": "chewy_breeds",
+      "id2": 584,
+      "similarity": 0.5187499999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Old Spanish Pointer",
+      "source1": "dogell_breeds",
+      "id1": 347,
+      "name2": "Old Danish Pointer",
+      "source2": "dogell_breeds",
+      "id2": 229,
+      "similarity": 0.618421052631579
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Istrian Coarse-haired Hound",
+      "source1": "dogell_breeds",
+      "id1": 348,
+      "name2": "Bosnian Coarse-haired Hound",
+      "source2": "dogell_breeds",
+      "id2": 250,
+      "similarity": 0.6755555555555555
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Istrian Coarse-haired Hound",
+      "source1": "dogell_breeds",
+      "id1": 348,
+      "name2": "Istrian Shorthaired Hound",
+      "source2": "dogell_breeds",
+      "id2": 309,
+      "similarity": 0.5133333333333333
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Kumaon Mastiff",
+      "source1": "dogell_breeds",
+      "id1": 354,
+      "name2": "Mastiff",
+      "source2": "akc_breeds",
+      "id2": 755,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Griffon Fauve de Bretagne",
+      "source1": "dogell_breeds",
+      "id1": 362,
+      "name2": "Basset Fauve de Bretagne",
+      "source2": "akc_breeds",
+      "id2": 640,
+      "similarity": 0.636
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Miniature Australian Shepherd",
+      "source1": "dogell_breeds",
+      "id1": 365,
+      "name2": "Miniature American Shepherd",
+      "source2": "akc_breeds",
+      "id2": 756,
+      "similarity": 0.5879310344827586
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Miniature Australian Shepherd",
+      "source1": "dogell_breeds",
+      "id1": 365,
+      "name2": "Australian Shepherd",
+      "source2": "akc_breeds",
+      "id2": 636,
+      "similarity": 0.6632183908045977
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Grand Fauve de Bretagne",
+      "source1": "dogell_breeds",
+      "id1": 394,
+      "name2": "Basset Fauve de Bretagne",
+      "source2": "akc_breeds",
+      "id2": 640,
+      "similarity": 0.645
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Grand Fauve de Bretagne",
+      "source1": "dogell_breeds",
+      "id1": 394,
+      "name2": "Griffon Fauve de Bretagne",
+      "source2": "dogell_breeds",
+      "id2": 362,
+      "similarity": 0.6599999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Mahratta Greyhound",
+      "source1": "dogell_breeds",
+      "id1": 396,
+      "name2": "Greyhound",
+      "source2": "chewy_breeds",
+      "id2": 584,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Kooikerhondje",
+      "source1": "dogell_breeds",
+      "id1": 397,
+      "name2": "Nederlandse Kooikerhondje",
+      "source2": "akc_breeds",
+      "id2": 762,
+      "similarity": 0.506
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Central Asian Ovtcharka",
+      "source1": "dogell_breeds",
+      "id1": 400,
+      "name2": "Central Asian Shepherd Dog",
+      "source2": "akc_breeds",
+      "id2": 678,
+      "similarity": 0.558695652173913
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Ariege Pointer",
+      "source1": "dogell_breeds",
+      "id1": 401,
+      "name2": "Pointer",
+      "source2": "akc_breeds",
+      "id2": 772,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Bavarian Mountain Hound",
+      "source1": "dogell_breeds",
+      "id1": 403,
+      "name2": "Montenegrin Mountain Hound",
+      "source2": "dogell_breeds",
+      "id2": 301,
+      "similarity": 0.5461538461538461
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Serbian Tricolour Hound",
+      "source1": "dogell_breeds",
+      "id1": 406,
+      "name2": "Serbian Hound",
+      "source2": "dogell_breeds",
+      "id2": 210,
+      "similarity": 0.636231884057971
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Austrian Black and Tan Hound",
+      "source1": "dogell_breeds",
+      "id1": 410,
+      "name2": "Black and Tan Coonhound",
+      "source2": "dogell_breeds",
+      "id2": 130,
+      "similarity": 0.5107142857142857
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Welsh Sheepdog",
+      "source1": "dogell_breeds",
+      "id1": 414,
+      "name2": "Old Welsh Grey Sheepdog",
+      "source2": "dogell_breeds",
+      "id2": 267,
+      "similarity": 0.5326086956521738
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Indian Spitz (Smaller)",
+      "source1": "dogell_breeds",
+      "id1": 418,
+      "name2": "Indian Spitz (Greater)",
+      "source2": "dogell_breeds",
+      "id2": 390,
+      "similarity": 0.575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Chien Français Blanc et Orange",
+      "source1": "dogell_breeds",
+      "id1": 425,
+      "name2": "Grand Anglo-Français Blanc et Orange",
+      "source2": "dogell_breeds",
+      "id2": 319,
+      "similarity": 0.6117647058823529
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Perro de Presa Canario",
+      "source1": "dogell_breeds",
+      "id1": 430,
+      "name2": "Presa Canario",
+      "source2": "akc_breeds",
+      "id2": 784,
+      "similarity": 0.5272727272727272
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Toy Bulldog",
+      "source1": "dogell_breeds",
+      "id1": 431,
+      "name2": "Bulldog",
+      "source2": "dogell_breeds",
+      "id2": 5,
+      "similarity": 0.5409090909090909
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Beagle-Harrier",
+      "source1": "dogell_breeds",
+      "id1": 445,
+      "name2": "Harrier",
+      "source2": "akc_breeds",
+      "id2": 729,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mioritic Shepherd",
+      "source1": "dogell_breeds",
+      "id1": 446,
+      "name2": "Romanian Mioritic Shepherd Dog",
+      "source2": "akc_breeds",
+      "id2": 793,
+      "similarity": 0.6628205128205128
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Bleu de Gascogne, Petit",
+      "source1": "dogell_breeds",
+      "id1": 449,
+      "name2": "Basset Bleu de Gascogne",
+      "source2": "dogell_breeds",
+      "id2": 377,
+      "similarity": 0.5504347826086956
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Perro de Presa Mallorquin",
+      "source1": "dogell_breeds",
+      "id1": 462,
+      "name2": "Perro de Presa Canario",
+      "source2": "dogell_breeds",
+      "id2": 430,
+      "similarity": 0.636
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Spanish Greyhound",
+      "source1": "dogell_breeds",
+      "id1": 469,
+      "name2": "Greyhound",
+      "source2": "chewy_breeds",
+      "id2": 584,
+      "similarity": 0.5088235294117647
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Chilean Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 478,
+      "name2": "Smooth Fox Terrier",
+      "source2": "chewy_breeds",
+      "id2": 647,
+      "similarity": 0.5394736842105263
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Chilean Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 478,
+      "name2": "Wire Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 99,
+      "similarity": 0.5710526315789474
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Chilean Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 478,
+      "name2": "Toy Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 112,
+      "similarity": 0.5394736842105263
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Chilean Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 478,
+      "name2": "Miniature Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 239,
+      "similarity": 0.5357142857142857
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Grand Bleu de Gascogne",
+      "source1": "dogell_breeds",
+      "id1": 489,
+      "name2": "Basset Bleu de Gascogne",
+      "source2": "dogell_breeds",
+      "id2": 377,
+      "similarity": 0.6417391304347826
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Grand Bleu de Gascogne",
+      "source1": "dogell_breeds",
+      "id1": 489,
+      "name2": "Bleu de Gascogne, Petit",
+      "source2": "dogell_breeds",
+      "id2": 449,
+      "similarity": 0.5563636363636364
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Kerry Beagle",
+      "source1": "dogell_breeds",
+      "id1": 490,
+      "name2": "Beagle",
+      "source2": "akc_breeds",
+      "id2": 641,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "East Siberian Laika",
+      "source1": "dogell_breeds",
+      "id1": 491,
+      "name2": "West Siberian Laika",
+      "source2": "dogell_breeds",
+      "id2": 205,
+      "similarity": 0.618421052631579
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Old English Bulldog",
+      "source1": "dogell_breeds",
+      "id1": 494,
+      "name2": "Old English Sheepdog",
+      "source2": "akc_breeds",
+      "id2": 767,
+      "similarity": 0.575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Old English Bulldog",
+      "source1": "dogell_breeds",
+      "id1": 494,
+      "name2": "Bulldog (English Bulldog)",
+      "source2": "chewy_breeds",
+      "id2": 542,
+      "similarity": 0.7014492753623188
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Old English Bulldog",
+      "source1": "dogell_breeds",
+      "id1": 494,
+      "name2": "Old English Terrier",
+      "source2": "dogell_breeds",
+      "id2": 294,
+      "similarity": 0.5394736842105263
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Teacup Australian Shepherd",
+      "source1": "dogell_breeds",
+      "id1": 496,
+      "name2": "Australian Shepherd",
+      "source2": "akc_breeds",
+      "id2": 636,
+      "similarity": 0.6858974358974359
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Teacup Australian Shepherd",
+      "source1": "dogell_breeds",
+      "id1": 496,
+      "name2": "Miniature Australian Shepherd",
+      "source2": "dogell_breeds",
+      "id2": 365,
+      "similarity": 0.5775862068965517
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Black and Tan Virginia Foxhound",
+      "source1": "dogell_breeds",
+      "id1": 502,
+      "name2": "Black and Tan Coonhound",
+      "source2": "dogell_breeds",
+      "id2": 130,
+      "similarity": 0.5435483870967741
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Picardy Spaniel",
+      "source1": "dogell_breeds",
+      "id1": 505,
+      "name2": "Blue Picardy Spaniel",
+      "source2": "akc_breeds",
+      "id2": 651,
+      "similarity": 0.6916666666666667
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Grand Anglo-Français Blanc et Noir",
+      "source1": "dogell_breeds",
+      "id1": 519,
+      "name2": "Grand Anglo-Français Blanc et Orange",
+      "source2": "dogell_breeds",
+      "id2": 319,
+      "similarity": 0.7470588235294118
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Water Spaniel",
+      "source1": "dogell_breeds",
+      "id1": 523,
+      "name2": "American Water Spaniel",
+      "source2": "akc_breeds",
+      "id2": 631,
+      "similarity": 0.5545454545454546
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Water Spaniel",
+      "source1": "dogell_breeds",
+      "id1": 523,
+      "name2": "English Cocker Spaniel",
+      "source2": "akc_breeds",
+      "id2": 703,
+      "similarity": 0.5954545454545455
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Water Spaniel",
+      "source1": "dogell_breeds",
+      "id1": 523,
+      "name2": "English Springer Spaniel",
+      "source2": "akc_breeds",
+      "id2": 705,
+      "similarity": 0.575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Water Spaniel",
+      "source1": "dogell_breeds",
+      "id1": 523,
+      "name2": "Irish Water Spaniel",
+      "source2": "akc_breeds",
+      "id2": 735,
+      "similarity": 0.5928571428571429
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Water Spaniel",
+      "source1": "dogell_breeds",
+      "id1": 523,
+      "name2": "English Toy Spaniel",
+      "source2": "dogell_breeds",
+      "id2": 134,
+      "similarity": 0.5928571428571429
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Water Spaniel",
+      "source1": "dogell_breeds",
+      "id1": 523,
+      "name2": "Tweed Water Spaniel",
+      "source2": "dogell_breeds",
+      "id2": 244,
+      "similarity": 0.55
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English White Terrier",
+      "source1": "dogell_breeds",
+      "id1": 532,
+      "name2": "Old English Terrier",
+      "source2": "dogell_breeds",
+      "id2": 294,
+      "similarity": 0.5071428571428571
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Alpine Mastiff",
+      "source1": "dogell_breeds",
+      "id1": 534,
+      "name2": "Mastiff",
+      "source2": "akc_breeds",
+      "id2": 755,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Slovakian Rough-haired Pointer",
+      "source1": "dogell_breeds",
+      "id1": 542,
+      "name2": "Slovakian Wirehaired Pointer",
+      "source2": "akc_breeds",
+      "id2": 807,
+      "similarity": 0.52
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Black Norwegian Elkhound",
+      "source1": "dogell_breeds",
+      "id1": 543,
+      "name2": "Norwegian Elkhound",
+      "source2": "chewy_breeds",
+      "id2": 616,
+      "similarity": 0.6916666666666667
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Styrian Coarse - haired Hound",
+      "source1": "dogell_breeds",
+      "id1": 549,
+      "name2": "Bosnian Coarse-haired Hound",
+      "source2": "dogell_breeds",
+      "id2": 250,
+      "similarity": 0.6755555555555555
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Styrian Coarse - haired Hound",
+      "source1": "dogell_breeds",
+      "id1": 549,
+      "name2": "Istrian Coarse-haired Hound",
+      "source2": "dogell_breeds",
+      "id2": 348,
+      "similarity": 0.6977777777777778
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Valley Bulldog",
+      "source1": "dogell_breeds",
+      "id1": 583,
+      "name2": "Bulldog",
+      "source2": "dogell_breeds",
+      "id2": 5,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Lab Pointer",
+      "source1": "dogell_breeds",
+      "id1": 610,
+      "name2": "Pointer",
+      "source2": "akc_breeds",
+      "id2": 772,
+      "similarity": 0.5409090909090909
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Maltese Shih Tzu",
+      "source1": "dogell_breeds",
+      "id1": 619,
+      "name2": "Shih Tzu",
+      "source2": "akc_breeds",
+      "id2": 804,
+      "similarity": 0.6166666666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Affen Border Terrier",
+      "source1": "dogell_breeds",
+      "id1": 624,
+      "name2": "Border Terrier",
+      "source2": "chewy_breeds",
+      "id2": 532,
+      "similarity": 0.6766666666666666
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Afghan Bay Retriever",
+      "source1": "dogell_breeds",
+      "id1": 635,
+      "name2": "Chesapeake Bay Retriever",
+      "source2": "akc_breeds",
+      "id2": 679,
+      "similarity": 0.5375
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Afghan Bay Retriever",
+      "source1": "dogell_breeds",
+      "id1": 635,
+      "name2": "Afghan Retriever",
+      "source2": "dogell_breeds",
+      "id2": 634,
+      "similarity": 0.7066666666666666
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Akita Chow",
+      "source1": "dogell_breeds",
+      "id1": 644,
+      "name2": "Chow Chow",
+      "source2": "akc_breeds",
+      "id2": 684,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Akita Chow",
+      "source1": "dogell_breeds",
+      "id1": 644,
+      "name2": "Akita",
+      "source2": "akc_breeds",
+      "id2": 626,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Akita Pit",
+      "source1": "dogell_breeds",
+      "id1": 645,
+      "name2": "Akita",
+      "source2": "akc_breeds",
+      "id2": 626,
+      "similarity": 0.5166666666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Walker Greyhound",
+      "source1": "dogell_breeds",
+      "id1": 664,
+      "name2": "Greyhound",
+      "source2": "chewy_breeds",
+      "id2": 584,
+      "similarity": 0.5187499999999999
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Welsh Mini Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 674,
+      "name2": "Welsh Terrier",
+      "source2": "chewy_breeds",
+      "id2": 660,
+      "similarity": 0.5272727272727272
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Welsh Wire Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 677,
+      "name2": "Welsh Terrier",
+      "source2": "chewy_breeds",
+      "id2": 660,
+      "similarity": 0.5272727272727272
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Welsh Wire Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 677,
+      "name2": "Wire Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 99,
+      "similarity": 0.743181818181818
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Welsh Wire Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 677,
+      "name2": "Welsh Mini Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 674,
+      "similarity": 0.6790909090909091
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Welsh Toy Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 678,
+      "name2": "Welsh Terrier",
+      "source2": "chewy_breeds",
+      "id2": 660,
+      "similarity": 0.5357142857142857
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Welsh Toy Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 678,
+      "name2": "Toy Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 112,
+      "similarity": 0.7392857142857142
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Welsh Toy Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 678,
+      "name2": "Welsh Mini Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 674,
+      "similarity": 0.6654545454545454
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Welsh Toy Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 678,
+      "name2": "Welsh Wire Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 677,
+      "similarity": 0.6654545454545454
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Welsh Smooth Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 679,
+      "name2": "Smooth Fox Terrier",
+      "source2": "chewy_breeds",
+      "id2": 647,
+      "similarity": 0.7499999999999999
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Welsh Smooth Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 679,
+      "name2": "Welsh Terrier",
+      "source2": "chewy_breeds",
+      "id2": 660,
+      "similarity": 0.5125
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Welsh Smooth Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 679,
+      "name2": "Welsh Mini Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 674,
+      "similarity": 0.6575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Welsh Smooth Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 679,
+      "name2": "Welsh Toy Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 678,
+      "similarity": 0.6575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "West Australian Terrier",
+      "source1": "dogell_breeds",
+      "id1": 681,
+      "name2": "Australian Terrier",
+      "source2": "chewy_breeds",
+      "id2": 514,
+      "similarity": 0.7014492753623188
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "West Highland Husky",
+      "source1": "dogell_breeds",
+      "id1": 683,
+      "name2": "West Highland Doxie",
+      "source2": "dogell_breeds",
+      "id2": 682,
+      "similarity": 0.5710526315789474
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "West Highland Corgi",
+      "source1": "dogell_breeds",
+      "id1": 684,
+      "name2": "West Highland Doxie",
+      "source2": "dogell_breeds",
+      "id2": 682,
+      "similarity": 0.5868421052631578
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "West Highland Corgi",
+      "source1": "dogell_breeds",
+      "id1": 684,
+      "name2": "West Highland Husky",
+      "source2": "dogell_breeds",
+      "id2": 683,
+      "similarity": 0.5710526315789474
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Wire Fo-Chon",
+      "source1": "dogell_breeds",
+      "id1": 702,
+      "name2": "Wire Fo-Tzu",
+      "source2": "dogell_breeds",
+      "id2": 700,
+      "similarity": 0.55
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Wire Fox Beagle",
+      "source1": "dogell_breeds",
+      "id1": 704,
+      "name2": "Wire Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 99,
+      "similarity": 0.5562499999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Wire Foxy Rat Terrier",
+      "source1": "dogell_breeds",
+      "id1": 708,
+      "name2": "Rat Terrier",
+      "source2": "chewy_breeds",
+      "id2": 632,
+      "similarity": 0.5071428571428571
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Wire Foxy Rat Terrier",
+      "source1": "dogell_breeds",
+      "id1": 708,
+      "name2": "Wire Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 99,
+      "similarity": 0.5085714285714285
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Wire Foxybull Terrier",
+      "source1": "dogell_breeds",
+      "id1": 711,
+      "name2": "Wire Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 99,
+      "similarity": 0.5785714285714285
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Wire Foxybull Terrier",
+      "source1": "dogell_breeds",
+      "id1": 711,
+      "name2": "Wire Foxy Rat Terrier",
+      "source2": "dogell_breeds",
+      "id2": 708,
+      "similarity": 0.5228571428571428
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Wire Pom Terrier",
+      "source1": "dogell_breeds",
+      "id1": 714,
+      "name2": "Wire Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 99,
+      "similarity": 0.6125
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Wire Pom Terrier",
+      "source1": "dogell_breeds",
+      "id1": 714,
+      "name2": "Wire Foxybull Terrier",
+      "source2": "dogell_breeds",
+      "id2": 711,
+      "similarity": 0.55
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Wire Scottish Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 717,
+      "name2": "Scottish Terrier",
+      "source2": "chewy_breeds",
+      "id2": 640,
+      "similarity": 0.542
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Wire Scottish Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 717,
+      "name2": "Wire Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 99,
+      "similarity": 0.7169999999999999
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Wire Scottish Fox Terrier",
+      "source1": "dogell_breeds",
+      "id1": 717,
+      "name2": "Welsh Wire Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 677,
+      "similarity": 0.612
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Wirehaired Pointing Griffiondor",
+      "source1": "dogell_breeds",
+      "id1": 719,
+      "name2": "Wirehaired Pointing Griffon",
+      "source2": "akc_breeds",
+      "id2": 829,
+      "similarity": 0.6112903225806452
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Vizsla Pin",
+      "source1": "dogell_breeds",
+      "id1": 727,
+      "name2": "Vizsla",
+      "source2": "akc_breeds",
+      "id2": 824,
+      "similarity": 0.53
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Vizsla Staff",
+      "source1": "dogell_breeds",
+      "id1": 728,
+      "name2": "Vizsla",
+      "source2": "akc_breeds",
+      "id2": 824,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Tibetan Golden Mastiff",
+      "source1": "dogell_breeds",
+      "id1": 734,
+      "name2": "Tibetan Mastiff",
+      "source2": "akc_breeds",
+      "id2": 820,
+      "similarity": 0.6712121212121211
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Tosa-Pei",
+      "source1": "dogell_breeds",
+      "id1": 742,
+      "name2": "Tosa",
+      "source2": "akc_breeds",
+      "id2": 822,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Toy Fo-Chon",
+      "source1": "dogell_breeds",
+      "id1": 745,
+      "name2": "Wire Fo-Chon",
+      "source2": "dogell_breeds",
+      "id2": 702,
+      "similarity": 0.55
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Toy Foodle",
+      "source1": "dogell_breeds",
+      "id1": 746,
+      "name2": "Toy Poodle",
+      "source2": "chewy_breeds",
+      "id2": 656,
+      "similarity": 0.5033333333333333
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Toy Fox Pinscher",
+      "source1": "dogell_breeds",
+      "id1": 747,
+      "name2": "Toy Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 112,
+      "similarity": 0.5375
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Fo-Tzu",
+      "source1": "dogell_breeds",
+      "id1": 748,
+      "name2": "Wire Fo-Tzu",
+      "source2": "dogell_breeds",
+      "id2": 700,
+      "similarity": 0.5409090909090909
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Fo-Tzu",
+      "source1": "dogell_breeds",
+      "id1": 748,
+      "name2": "Toy Fo-Chon",
+      "source2": "dogell_breeds",
+      "id2": 745,
+      "similarity": 0.5409090909090909
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Fox Beagle",
+      "source1": "dogell_breeds",
+      "id1": 749,
+      "name2": "Toy Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 112,
+      "similarity": 0.55
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Fox Beagle",
+      "source1": "dogell_breeds",
+      "id1": 749,
+      "name2": "Wire Fox Beagle",
+      "source2": "dogell_breeds",
+      "id2": 704,
+      "similarity": 0.57
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Fox Beagle",
+      "source1": "dogell_breeds",
+      "id1": 749,
+      "name2": "Toy Fox Pinscher",
+      "source2": "dogell_breeds",
+      "id2": 747,
+      "similarity": 0.5187499999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Foxie Doxie",
+      "source1": "dogell_breeds",
+      "id1": 750,
+      "name2": "Wire Foxie Doxie",
+      "source2": "dogell_breeds",
+      "id2": 699,
+      "similarity": 0.575
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Toy Foxy Russell",
+      "source1": "dogell_breeds",
+      "id1": 753,
+      "name2": "Wire Foxy Russell",
+      "source2": "dogell_breeds",
+      "id2": 710,
+      "similarity": 0.5794117647058823
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Foxybull Terrier",
+      "source1": "dogell_breeds",
+      "id1": 754,
+      "name2": "Toy Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 112,
+      "similarity": 0.575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Foxybull Terrier",
+      "source1": "dogell_breeds",
+      "id1": 754,
+      "name2": "Toy Manchester Terrier",
+      "source2": "dogell_breeds",
+      "id2": 310,
+      "similarity": 0.5136363636363636
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Foxybull Terrier",
+      "source1": "dogell_breeds",
+      "id1": 754,
+      "name2": "Wire Foxybull Terrier",
+      "source2": "dogell_breeds",
+      "id2": 711,
+      "similarity": 0.5928571428571429
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Foxy Rat Terrier",
+      "source1": "dogell_breeds",
+      "id1": 758,
+      "name2": "Rat Terrier",
+      "source2": "chewy_breeds",
+      "id2": 632,
+      "similarity": 0.515
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Toy Foxy Rat Terrier",
+      "source1": "dogell_breeds",
+      "id1": 758,
+      "name2": "Toy Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 112,
+      "similarity": 0.5049999999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Toy Foxy Rat Terrier",
+      "source1": "dogell_breeds",
+      "id1": 758,
+      "name2": "Wire Foxy Rat Terrier",
+      "source2": "dogell_breeds",
+      "id2": 708,
+      "similarity": 0.6628571428571428
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Foxy Rat Terrier",
+      "source1": "dogell_breeds",
+      "id1": 758,
+      "name2": "Toy Foxybull Terrier",
+      "source2": "dogell_breeds",
+      "id2": 754,
+      "similarity": 0.52
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Pom Terrier",
+      "source1": "dogell_breeds",
+      "id1": 759,
+      "name2": "Toy Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 112,
+      "similarity": 0.61
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Pom Terrier",
+      "source1": "dogell_breeds",
+      "id1": 759,
+      "name2": "Toy Manchester Terrier",
+      "source2": "dogell_breeds",
+      "id2": 310,
+      "similarity": 0.5136363636363636
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Pom Terrier",
+      "source1": "dogell_breeds",
+      "id1": 759,
+      "name2": "Wire Pom Terrier",
+      "source2": "dogell_breeds",
+      "id2": 714,
+      "similarity": 0.575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Pom Terrier",
+      "source1": "dogell_breeds",
+      "id1": 759,
+      "name2": "Toy Foxybull Terrier",
+      "source2": "dogell_breeds",
+      "id2": 754,
+      "similarity": 0.5449999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Toy Rat Doxie",
+      "source1": "dogell_breeds",
+      "id1": 762,
+      "name2": "Toy Foxie Doxie",
+      "source2": "dogell_breeds",
+      "id2": 750,
+      "similarity": 0.55
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Alaskan Husky Shepherd",
+      "source1": "dogell_breeds",
+      "id1": 771,
+      "name2": "Alaskan Husky",
+      "source2": "dogell_breeds",
+      "id2": 486,
+      "similarity": 0.6439393939393938
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Alaskan Shepherd",
+      "source1": "dogell_breeds",
+      "id1": 772,
+      "name2": "Alaskan Husky Shepherd",
+      "source2": "dogell_breeds",
+      "id2": 771,
+      "similarity": 0.6848484848484848
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "American Boston Bull Terrier",
+      "source1": "dogell_breeds",
+      "id1": 776,
+      "name2": "American Pit Bull Terrier",
+      "source2": "chewy_breeds",
+      "id2": 507,
+      "similarity": 0.6664285714285714
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Boston Bull Terrier",
+      "source1": "dogell_breeds",
+      "id1": 776,
+      "name2": "Boston Terrier",
+      "source2": "chewy_breeds",
+      "id2": 534,
+      "similarity": 0.5
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "American Bull-Aussie",
+      "source1": "dogell_breeds",
+      "id1": 778,
+      "name2": "American Bull-Jack",
+      "source2": "dogell_breeds",
+      "id2": 777,
+      "similarity": 0.5599999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Bull Dogue De Bordeaux",
+      "source1": "dogell_breeds",
+      "id1": 779,
+      "name2": "Dogue de Bordeaux",
+      "source2": "akc_breeds",
+      "id2": 699,
+      "similarity": 0.584516129032258
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Bull Pei",
+      "source1": "dogell_breeds",
+      "id1": 780,
+      "name2": "American Bull-Jack",
+      "source2": "dogell_breeds",
+      "id2": 777,
+      "similarity": 0.5833333333333333
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Bull Pei",
+      "source1": "dogell_breeds",
+      "id1": 780,
+      "name2": "American Bull-Aussie",
+      "source2": "dogell_breeds",
+      "id2": 778,
+      "similarity": 0.575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Bull Staffy",
+      "source1": "dogell_breeds",
+      "id1": 781,
+      "name2": "American Bull-Jack",
+      "source2": "dogell_breeds",
+      "id2": 777,
+      "similarity": 0.575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Bull Staffy",
+      "source1": "dogell_breeds",
+      "id1": 781,
+      "name2": "American Bull-Aussie",
+      "source2": "dogell_breeds",
+      "id2": 778,
+      "similarity": 0.5599999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Bull Staffy",
+      "source1": "dogell_breeds",
+      "id1": 781,
+      "name2": "American Bull Pei",
+      "source2": "dogell_breeds",
+      "id2": 780,
+      "similarity": 0.5599999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Bulldog Shepherd",
+      "source1": "dogell_breeds",
+      "id1": 783,
+      "name2": "American Bulldog",
+      "source2": "akc_breeds",
+      "id2": 629,
+      "similarity": 0.6586666666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "American Bulldog Shepherd",
+      "source1": "dogell_breeds",
+      "id1": 783,
+      "name2": "American White Shepherd",
+      "source2": "dogell_breeds",
+      "id2": 510,
+      "similarity": 0.566
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "American Bull Dane",
+      "source1": "dogell_breeds",
+      "id1": 786,
+      "name2": "American Bull-Jack",
+      "source2": "dogell_breeds",
+      "id2": 777,
+      "similarity": 0.6
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Bull Dane",
+      "source1": "dogell_breeds",
+      "id1": 786,
+      "name2": "American Bull-Aussie",
+      "source2": "dogell_breeds",
+      "id2": 778,
+      "similarity": 0.575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Bull Dane",
+      "source1": "dogell_breeds",
+      "id1": 786,
+      "name2": "American Bull Pei",
+      "source2": "dogell_breeds",
+      "id2": 780,
+      "similarity": 0.5833333333333333
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Bull Dane",
+      "source1": "dogell_breeds",
+      "id1": 786,
+      "name2": "American Bull Staffy",
+      "source2": "dogell_breeds",
+      "id2": 781,
+      "similarity": 0.575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Bully Staffy Bull Terrier",
+      "source1": "dogell_breeds",
+      "id1": 787,
+      "name2": "American Pit Bull Terrier",
+      "source2": "chewy_breeds",
+      "id2": 507,
+      "similarity": 0.5529411764705883
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Bully Staffy Bull Terrier",
+      "source1": "dogell_breeds",
+      "id1": 787,
+      "name2": "American Boston Bull Terrier",
+      "source2": "dogell_breeds",
+      "id2": 776,
+      "similarity": 0.5705882352941176
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Bully Staffy Bull Terrier",
+      "source1": "dogell_breeds",
+      "id1": 787,
+      "name2": "American Bull Staffy",
+      "source2": "dogell_breeds",
+      "id2": 781,
+      "similarity": 0.5964705882352941
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "American Cocker Chow",
+      "source1": "dogell_breeds",
+      "id1": 788,
+      "name2": "American Cocker Spaniel",
+      "source2": "dogell_breeds",
+      "id2": 32,
+      "similarity": 0.558695652173913
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Chow Bulldog",
+      "source1": "dogell_breeds",
+      "id1": 789,
+      "name2": "American Bulldog",
+      "source2": "akc_breeds",
+      "id2": 629,
+      "similarity": 0.6952380952380952
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Chow Bulldog",
+      "source1": "dogell_breeds",
+      "id1": 789,
+      "name2": "American Cocker Chow",
+      "source2": "dogell_breeds",
+      "id2": 788,
+      "similarity": 0.5214285714285714
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Foxy Dane",
+      "source1": "dogell_breeds",
+      "id1": 792,
+      "name2": "American Bull Dane",
+      "source2": "dogell_breeds",
+      "id2": 786,
+      "similarity": 0.5833333333333333
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American French Bull Terrier",
+      "source1": "dogell_breeds",
+      "id1": 793,
+      "name2": "American Pit Bull Terrier",
+      "source2": "chewy_breeds",
+      "id2": 507,
+      "similarity": 0.6557142857142857
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American French Bull Terrier",
+      "source1": "dogell_breeds",
+      "id1": 793,
+      "name2": "American Boston Bull Terrier",
+      "source2": "dogell_breeds",
+      "id2": 776,
+      "similarity": 0.6557142857142857
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American French Bull Terrier",
+      "source1": "dogell_breeds",
+      "id1": 793,
+      "name2": "American Bully Staffy Bull Terrier",
+      "source2": "dogell_breeds",
+      "id2": 787,
+      "similarity": 0.5441176470588235
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American French Bulldog",
+      "source1": "dogell_breeds",
+      "id1": 794,
+      "name2": "French Bulldog",
+      "source2": "akc_breeds",
+      "id2": 713,
+      "similarity": 0.6492753623188405
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American French Bulldog",
+      "source1": "dogell_breeds",
+      "id1": 794,
+      "name2": "American Chow Bulldog",
+      "source2": "dogell_breeds",
+      "id2": 789,
+      "similarity": 0.5717391304347825
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Lab Foxhound",
+      "source1": "dogell_breeds",
+      "id1": 797,
+      "name2": "American Foxhound",
+      "source2": "chewy_breeds",
+      "id2": 506,
+      "similarity": 0.7095238095238094
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Masti-Bull",
+      "source1": "dogell_breeds",
+      "id1": 798,
+      "name2": "American Bull-Jack",
+      "source2": "dogell_breeds",
+      "id2": 777,
+      "similarity": 0.5078947368421053
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Masti-Bull",
+      "source1": "dogell_breeds",
+      "id1": 798,
+      "name2": "American Bull-Aussie",
+      "source2": "dogell_breeds",
+      "id2": 778,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Masti-Bull",
+      "source1": "dogell_breeds",
+      "id1": 798,
+      "name2": "American Bull Pei",
+      "source2": "dogell_breeds",
+      "id2": 780,
+      "similarity": 0.5078947368421053
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Masti-Bull",
+      "source1": "dogell_breeds",
+      "id1": 798,
+      "name2": "American Bull Dane",
+      "source2": "dogell_breeds",
+      "id2": 786,
+      "similarity": 0.5078947368421053
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Neo Bull",
+      "source1": "dogell_breeds",
+      "id1": 800,
+      "name2": "American Bull-Jack",
+      "source2": "dogell_breeds",
+      "id2": 777,
+      "similarity": 0.5166666666666666
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Neo Bull",
+      "source1": "dogell_breeds",
+      "id1": 800,
+      "name2": "American Bull-Aussie",
+      "source2": "dogell_breeds",
+      "id2": 778,
+      "similarity": 0.515
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Neo Bull",
+      "source1": "dogell_breeds",
+      "id1": 800,
+      "name2": "American Bull Pei",
+      "source2": "dogell_breeds",
+      "id2": 780,
+      "similarity": 0.5088235294117647
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Neo Bull",
+      "source1": "dogell_breeds",
+      "id1": 800,
+      "name2": "American Bull Staffy",
+      "source2": "dogell_breeds",
+      "id2": 781,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Neo Bull",
+      "source1": "dogell_breeds",
+      "id1": 800,
+      "name2": "American Bull Dane",
+      "source2": "dogell_breeds",
+      "id2": 786,
+      "similarity": 0.5166666666666666
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Neo Bull",
+      "source1": "dogell_breeds",
+      "id1": 800,
+      "name2": "American Masti-Bull",
+      "source2": "dogell_breeds",
+      "id2": 798,
+      "similarity": 0.5710526315789474
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Staffy Bullmastiff",
+      "source1": "dogell_breeds",
+      "id1": 804,
+      "name2": "American Bull Staffy",
+      "source2": "dogell_breeds",
+      "id2": 781,
+      "similarity": 0.5277777777777777
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Aussie Brittany",
+      "source1": "dogell_breeds",
+      "id1": 811,
+      "name2": "Brittany",
+      "source2": "akc_breeds",
+      "id2": 665,
+      "similarity": 0.51
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Azawakh Borzoi",
+      "source1": "dogell_breeds",
+      "id1": 825,
+      "name2": "Azawakh",
+      "source2": "dogell_breeds",
+      "id2": 483,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Australian Yorkshire Terrier",
+      "source1": "dogell_breeds",
+      "id1": 831,
+      "name2": "Australian Terrier",
+      "source2": "chewy_breeds",
+      "id2": 514,
+      "similarity": 0.6595238095238094
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Australian Yorkshire Terrier",
+      "source1": "dogell_breeds",
+      "id1": 831,
+      "name2": "Yorkshire Terrier",
+      "source2": "chewy_breeds",
+      "id2": 664,
+      "similarity": 0.6488095238095237
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Basenji Pit",
+      "source1": "dogell_breeds",
+      "id1": 833,
+      "name2": "Basenji",
+      "source2": "chewy_breeds",
+      "id2": 516,
+      "similarity": 0.5409090909090909
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Beagle Chin",
+      "source1": "dogell_breeds",
+      "id1": 861,
+      "name2": "Beagle",
+      "source2": "akc_breeds",
+      "id2": 641,
+      "similarity": 0.5136363636363636
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Beagle Pit",
+      "source1": "dogell_breeds",
+      "id1": 862,
+      "name2": "Beagle",
+      "source2": "akc_breeds",
+      "id2": 641,
+      "similarity": 0.53
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Beagle Point",
+      "source1": "dogell_breeds",
+      "id1": 863,
+      "name2": "Beagle",
+      "source2": "akc_breeds",
+      "id2": 641,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Black and Tan Coonoodle",
+      "source1": "dogell_breeds",
+      "id1": 886,
+      "name2": "Black and Tan Coonhound",
+      "source2": "dogell_breeds",
+      "id2": 130,
+      "similarity": 0.6678260869565217
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Black and Tan Coonoodle",
+      "source1": "dogell_breeds",
+      "id1": 886,
+      "name2": "Black and Tan Virginia Foxhound",
+      "source2": "dogell_breeds",
+      "id2": 502,
+      "similarity": 0.514516129032258
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Black and Tan Coonshepherd",
+      "source1": "dogell_breeds",
+      "id1": 887,
+      "name2": "Black and Tan Coonhound",
+      "source2": "dogell_breeds",
+      "id2": 130,
+      "similarity": 0.6507692307692308
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Black and Tan Coonshepherd",
+      "source1": "dogell_breeds",
+      "id1": 887,
+      "name2": "Black and Tan Virginia Foxhound",
+      "source2": "dogell_breeds",
+      "id2": 502,
+      "similarity": 0.514516129032258
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Black and Tan Coonshepherd",
+      "source1": "dogell_breeds",
+      "id1": 887,
+      "name2": "Black and Tan Coonoodle",
+      "source2": "dogell_breeds",
+      "id2": 886,
+      "similarity": 0.6392307692307693
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Black and Tan Labhound",
+      "source1": "dogell_breeds",
+      "id1": 888,
+      "name2": "Black and Tan Coonhound",
+      "source2": "dogell_breeds",
+      "id2": 130,
+      "similarity": 0.6678260869565217
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Black and Tan Labhound",
+      "source1": "dogell_breeds",
+      "id1": 888,
+      "name2": "Austrian Black and Tan Hound",
+      "source2": "dogell_breeds",
+      "id2": 410,
+      "similarity": 0.5214285714285714
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Black and Tan Labhound",
+      "source1": "dogell_breeds",
+      "id1": 888,
+      "name2": "Black and Tan Virginia Foxhound",
+      "source2": "dogell_breeds",
+      "id2": 502,
+      "similarity": 0.5435483870967741
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Black and Tan Labhound",
+      "source1": "dogell_breeds",
+      "id1": 888,
+      "name2": "Black and Tan Coonoodle",
+      "source2": "dogell_breeds",
+      "id2": 886,
+      "similarity": 0.6156521739130435
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Black and Tan Labhound",
+      "source1": "dogell_breeds",
+      "id1": 888,
+      "name2": "Black and Tan Coonshepherd",
+      "source2": "dogell_breeds",
+      "id2": 887,
+      "similarity": 0.6046153846153846
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Black Mouth Pom Cur",
+      "source1": "dogell_breeds",
+      "id1": 889,
+      "name2": "Black Mouth Cur",
+      "source2": "dogell_breeds",
+      "id2": 321,
+      "similarity": 0.7618421052631578
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Blue Spaniel",
+      "source1": "dogell_breeds",
+      "id1": 892,
+      "name2": "Blue Picardy Spaniel",
+      "source2": "akc_breeds",
+      "id2": 651,
+      "similarity": 0.6466666666666666
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Blue-Tzu Heeler",
+      "source1": "dogell_breeds",
+      "id1": 893,
+      "name2": "Blue Heeler",
+      "source2": "dogell_breeds",
+      "id2": 515,
+      "similarity": 0.6866666666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Black Russian Wolfhound Terrier",
+      "source1": "dogell_breeds",
+      "id1": 894,
+      "name2": "Black Russian Terrier",
+      "source2": "dogell_breeds",
+      "id2": 117,
+      "similarity": 0.7282258064516128
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Bluetick Coonhound Harrier",
+      "source1": "dogell_breeds",
+      "id1": 896,
+      "name2": "Bluetick Coonhound",
+      "source2": "chewy_breeds",
+      "id2": 528,
+      "similarity": 0.6743589743589743
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Boerboel Bernard",
+      "source1": "dogell_breeds",
+      "id1": 900,
+      "name2": "Boerboel",
+      "source2": "akc_breeds",
+      "id2": 652,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Bluetick Rat Terrier",
+      "source1": "dogell_breeds",
+      "id1": 901,
+      "name2": "Rat Terrier",
+      "source2": "chewy_breeds",
+      "id2": 632,
+      "similarity": 0.6316666666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Boerboel Pit",
+      "source1": "dogell_breeds",
+      "id1": 904,
+      "name2": "Boerboel",
+      "source2": "akc_breeds",
+      "id2": 652,
+      "similarity": 0.55
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Akbash Collie",
+      "source1": "dogell_breeds",
+      "id1": 910,
+      "name2": "Border Collie",
+      "source2": "akc_breeds",
+      "id2": 654,
+      "similarity": 0.6616666666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Akita Collie",
+      "source1": "dogell_breeds",
+      "id1": 916,
+      "name2": "Border Collie",
+      "source2": "akc_breeds",
+      "id2": 654,
+      "similarity": 0.6719298245614035
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Akita Collie",
+      "source1": "dogell_breeds",
+      "id1": 916,
+      "name2": "Border Akbash Collie",
+      "source2": "dogell_breeds",
+      "id2": 910,
+      "similarity": 0.59
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border-Aussie",
+      "source1": "dogell_breeds",
+      "id1": 918,
+      "name2": "Border Aussie Terrollie",
+      "source2": "dogell_breeds",
+      "id2": 915,
+      "similarity": 0.636231884057971
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Bluetick Collie",
+      "source1": "dogell_breeds",
+      "id1": 919,
+      "name2": "Border Collie",
+      "source2": "akc_breeds",
+      "id2": 654,
+      "similarity": 0.6439393939393938
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Bluetick Collie",
+      "source1": "dogell_breeds",
+      "id1": 919,
+      "name2": "Border Akbash Collie",
+      "source2": "dogell_breeds",
+      "id2": 910,
+      "similarity": 0.5409090909090909
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Bluetick Collie",
+      "source1": "dogell_breeds",
+      "id1": 919,
+      "name2": "Border Akita Collie",
+      "source2": "dogell_breeds",
+      "id2": 916,
+      "similarity": 0.5545454545454546
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Bernard",
+      "source1": "dogell_breeds",
+      "id1": 921,
+      "name2": "Border Collie",
+      "source2": "akc_breeds",
+      "id2": 654,
+      "similarity": 0.6523809523809523
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Britt",
+      "source1": "dogell_breeds",
+      "id1": 922,
+      "name2": "Border Collie",
+      "source2": "akc_breeds",
+      "id2": 654,
+      "similarity": 0.6719298245614035
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Britt",
+      "source1": "dogell_breeds",
+      "id1": 922,
+      "name2": "Border Collie Bernard",
+      "source2": "dogell_breeds",
+      "id2": 921,
+      "similarity": 0.5785714285714285
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Cocker",
+      "source1": "dogell_breeds",
+      "id1": 923,
+      "name2": "Border Collie",
+      "source2": "akc_breeds",
+      "id2": 654,
+      "similarity": 0.6616666666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Cocker",
+      "source1": "dogell_breeds",
+      "id1": 923,
+      "name2": "Border Akbash Collie",
+      "source2": "dogell_breeds",
+      "id2": 910,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Cocker",
+      "source1": "dogell_breeds",
+      "id1": 923,
+      "name2": "Border Akita Collie",
+      "source2": "dogell_breeds",
+      "id2": 916,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Cocker",
+      "source1": "dogell_breeds",
+      "id1": 923,
+      "name2": "Border Bluetick Collie",
+      "source2": "dogell_breeds",
+      "id2": 919,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Cocker",
+      "source1": "dogell_breeds",
+      "id1": 923,
+      "name2": "Border Collie Bernard",
+      "source2": "dogell_breeds",
+      "id2": 921,
+      "similarity": 0.5642857142857143
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Cocker",
+      "source1": "dogell_breeds",
+      "id1": 923,
+      "name2": "Border Collie Britt",
+      "source2": "dogell_breeds",
+      "id2": 922,
+      "similarity": 0.5599999999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Bull Staffy",
+      "source1": "dogell_breeds",
+      "id1": 924,
+      "name2": "Border Collie",
+      "source2": "akc_breeds",
+      "id2": 654,
+      "similarity": 0.506
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Pyrenees",
+      "source1": "dogell_breeds",
+      "id1": 925,
+      "name2": "Border Collie",
+      "source2": "akc_breeds",
+      "id2": 654,
+      "similarity": 0.6523809523809523
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Pyrenees",
+      "source1": "dogell_breeds",
+      "id1": 925,
+      "name2": "Border Collie Bernard",
+      "source2": "dogell_breeds",
+      "id2": 921,
+      "similarity": 0.5642857142857143
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Pyrenees",
+      "source1": "dogell_breeds",
+      "id1": 925,
+      "name2": "Border Collie Britt",
+      "source2": "dogell_breeds",
+      "id2": 922,
+      "similarity": 0.5642857142857143
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Pyrenees",
+      "source1": "dogell_breeds",
+      "id1": 925,
+      "name2": "Border Collie Cocker",
+      "source2": "dogell_breeds",
+      "id2": 923,
+      "similarity": 0.5642857142857143
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Lakeland",
+      "source1": "dogell_breeds",
+      "id1": 926,
+      "name2": "Border Collie",
+      "source2": "akc_breeds",
+      "id2": 654,
+      "similarity": 0.6439393939393938
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Lakeland",
+      "source1": "dogell_breeds",
+      "id1": 926,
+      "name2": "Border Collie Bernard",
+      "source2": "dogell_breeds",
+      "id2": 921,
+      "similarity": 0.5681818181818181
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Lakeland",
+      "source1": "dogell_breeds",
+      "id1": 926,
+      "name2": "Border Collie Britt",
+      "source2": "dogell_breeds",
+      "id2": 922,
+      "similarity": 0.5409090909090909
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Lakeland",
+      "source1": "dogell_breeds",
+      "id1": 926,
+      "name2": "Border Collie Cocker",
+      "source2": "dogell_breeds",
+      "id2": 923,
+      "similarity": 0.5545454545454546
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Lakeland",
+      "source1": "dogell_breeds",
+      "id1": 926,
+      "name2": "Border Collie Pyrenees",
+      "source2": "dogell_breeds",
+      "id2": 925,
+      "similarity": 0.5545454545454546
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Malamute Collie",
+      "source1": "dogell_breeds",
+      "id1": 931,
+      "name2": "Border Collie",
+      "source2": "akc_breeds",
+      "id2": 654,
+      "similarity": 0.6439393939393938
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Malamute Collie",
+      "source1": "dogell_breeds",
+      "id1": 931,
+      "name2": "Border Akbash Collie",
+      "source2": "dogell_breeds",
+      "id2": 910,
+      "similarity": 0.5545454545454546
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Malamute Collie",
+      "source1": "dogell_breeds",
+      "id1": 931,
+      "name2": "Border Akita Collie",
+      "source2": "dogell_breeds",
+      "id2": 916,
+      "similarity": 0.5681818181818181
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Malamute Collie",
+      "source1": "dogell_breeds",
+      "id1": 931,
+      "name2": "Border Bluetick Collie",
+      "source2": "dogell_breeds",
+      "id2": 919,
+      "similarity": 0.5409090909090909
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Malamute Collie",
+      "source1": "dogell_breeds",
+      "id1": 931,
+      "name2": "Border Collie Cocker",
+      "source2": "dogell_breeds",
+      "id2": 923,
+      "similarity": 0.5136363636363636
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Malamute Terrier",
+      "source1": "dogell_breeds",
+      "id1": 933,
+      "name2": "Border Terrier",
+      "source2": "chewy_breeds",
+      "id2": 532,
+      "similarity": 0.6492753623188405
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Malamute Terrier",
+      "source1": "dogell_breeds",
+      "id1": 933,
+      "name2": "Border Malamute Collie",
+      "source2": "dogell_breeds",
+      "id2": 931,
+      "similarity": 0.5847826086956521
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Boston Border Collie",
+      "source1": "dogell_breeds",
+      "id1": 954,
+      "name2": "Border Collie",
+      "source2": "akc_breeds",
+      "id2": 654,
+      "similarity": 0.6616666666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Boston Border Collie",
+      "source1": "dogell_breeds",
+      "id1": 954,
+      "name2": "Border Akbash Collie",
+      "source2": "dogell_breeds",
+      "id2": 910,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Boston Border Collie",
+      "source1": "dogell_breeds",
+      "id1": 954,
+      "name2": "Border Akita Collie",
+      "source2": "dogell_breeds",
+      "id2": 916,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Boston Border Collie",
+      "source1": "dogell_breeds",
+      "id1": 954,
+      "name2": "Border Bluetick Collie",
+      "source2": "dogell_breeds",
+      "id2": 919,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Boston Mastiff Terrier",
+      "source1": "dogell_breeds",
+      "id1": 964,
+      "name2": "Boston Terrier",
+      "source2": "chewy_breeds",
+      "id2": 534,
+      "similarity": 0.6575757575757575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Box-a-Shar",
+      "source1": "dogell_breeds",
+      "id1": 972,
+      "name2": "Box-a-Pug",
+      "source2": "dogell_breeds",
+      "id2": 971,
+      "similarity": 0.53
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Boxer Bloodhound",
+      "source1": "dogell_breeds",
+      "id1": 974,
+      "name2": "Bloodhound",
+      "source2": "chewy_breeds",
+      "id2": 527,
+      "similarity": 0.5375
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Boxer Chow",
+      "source1": "dogell_breeds",
+      "id1": 975,
+      "name2": "Chow Chow",
+      "source2": "akc_breeds",
+      "id2": 684,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Boxer Chow",
+      "source1": "dogell_breeds",
+      "id1": 975,
+      "name2": "Boxer",
+      "source2": "akc_breeds",
+      "id2": 658,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Boxer Jack",
+      "source1": "dogell_breeds",
+      "id1": 976,
+      "name2": "Boxer",
+      "source2": "akc_breeds",
+      "id2": 658,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Boxer Whippet",
+      "source1": "dogell_breeds",
+      "id1": 978,
+      "name2": "Whippet",
+      "source2": "akc_breeds",
+      "id2": 828,
+      "similarity": 0.5115384615384615
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Brittany Beagle",
+      "source1": "dogell_breeds",
+      "id1": 992,
+      "name2": "Brittany",
+      "source2": "akc_breeds",
+      "id2": 665,
+      "similarity": 0.51
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Broholmer Pit",
+      "source1": "dogell_breeds",
+      "id1": 994,
+      "name2": "Broholmer",
+      "source2": "akc_breeds",
+      "id2": 666,
+      "similarity": 0.5576923076923077
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Boerboel Pei",
+      "source1": "dogell_breeds",
+      "id1": 995,
+      "name2": "Boerboel",
+      "source2": "akc_breeds",
+      "id2": 652,
+      "similarity": 0.55
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Appenzeller Sennenhunde",
+      "source1": "dogtime_breeds",
+      "id1": 86,
+      "name2": "Appenzeller Sennenhund",
+      "source2": "akc_breeds",
+      "id2": 633,
+      "similarity": 0.5202898550724637
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Australian Shepherd Lab Mix",
+      "source1": "dogtime_breeds",
+      "id1": 104,
+      "name2": "Australian Shepherd",
+      "source2": "akc_breeds",
+      "id2": 636,
+      "similarity": 0.5611111111111111
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Australian Shepherd Husky",
+      "source1": "dogtime_breeds",
+      "id1": 103,
+      "name2": "Australian Shepherd",
+      "source2": "akc_breeds",
+      "id2": 636,
+      "similarity": 0.6946666666666665
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Australian Shepherd Husky",
+      "source1": "dogtime_breeds",
+      "id1": 103,
+      "name2": "Teacup Australian Shepherd",
+      "source2": "dogell_breeds",
+      "id2": 496,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Australian Shepherd Husky",
+      "source1": "dogtime_breeds",
+      "id1": 103,
+      "name2": "Australian Shepherd Lab Mix",
+      "source2": "dogtime_breeds",
+      "id2": 104,
+      "similarity": 0.5022222222222221
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Australian Shepherd Pit Bull Mix",
+      "source1": "dogtime_breeds",
+      "id1": 105,
+      "name2": "Australian Shepherd Lab Mix",
+      "source2": "dogtime_breeds",
+      "id2": 104,
+      "similarity": 0.584375
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Bull Pei",
+      "source1": "dogtime_breeds",
+      "id1": 187,
+      "name2": "American Bull Pei",
+      "source2": "dogell_breeds",
+      "id2": 780,
+      "similarity": 0.6078431372549019
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Canadian Inuit Dog Canadian Eskimo Dog",
+      "source1": "dogtime_breeds",
+      "id1": 198,
+      "name2": "Canadian Eskimo Dog",
+      "source2": "akc_breeds",
+      "id2": 671,
+      "similarity": 0.6166666666666666
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Cav A Jack",
+      "source1": "dogtime_breeds",
+      "id1": 206,
+      "name2": "Cav A Malt",
+      "source2": "dogtime_breeds",
+      "id2": 205,
+      "similarity": 0.5599999999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Small Munsterlander Pointer",
+      "source1": "dogtime_breeds",
+      "id1": 504,
+      "name2": "Small Munsterlander",
+      "source2": "akc_breeds",
+      "id2": 810,
+      "similarity": 0.6777777777777777
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Czechoslovakian Vlcak",
+      "source1": "dogtime_breeds",
+      "id1": 255,
+      "name2": "Czechoslovakian Vlciak",
+      "source2": "akc_breeds",
+      "id2": 692,
+      "similarity": 0.5196969696969697
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "White Shepherd",
+      "source1": "dogtime_breeds",
+      "id1": 544,
+      "name2": "American White Shepherd",
+      "source2": "dogell_breeds",
+      "id2": 510,
+      "similarity": 0.6492753623188405
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Frenchton",
+      "source1": "dogtime_breeds",
+      "id1": 293,
+      "name2": "Frenchton Bulldog",
+      "source2": "dogell_breeds",
+      "id2": 552,
+      "similarity": 0.5088235294117647
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "German Shepherd Pit Bull",
+      "source1": "dogtime_breeds",
+      "id1": 298,
+      "name2": "German Shepherd Dog",
+      "source2": "akc_breeds",
+      "id2": 717,
+      "similarity": 0.5375
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "German Shepherd Pit Bull",
+      "source1": "dogtime_breeds",
+      "id1": 298,
+      "name2": "Australian Shepherd Pit Bull Mix",
+      "source2": "dogtime_breeds",
+      "id2": 105,
+      "similarity": 0.546875
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "German Shepherd Rottweiler Mix",
+      "source1": "dogtime_breeds",
+      "id1": 299,
+      "name2": "German Shepherd Dog",
+      "source2": "akc_breeds",
+      "id2": 717,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Cocker Retriever",
+      "source1": "dogtime_breeds",
+      "id1": 311,
+      "name2": "Golden Retriever",
+      "source2": "akc_breeds",
+      "id2": 722,
+      "similarity": 0.6753623188405796
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Retriever Corgi",
+      "source1": "dogtime_breeds",
+      "id1": 315,
+      "name2": "Golden Retriever",
+      "source2": "akc_breeds",
+      "id2": 722,
+      "similarity": 0.6848484848484848
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Bernedoodle",
+      "source1": "dogtime_breeds",
+      "id1": 393,
+      "name2": "Bernedoodle",
+      "source2": "chewy_breeds",
+      "id2": 523,
+      "similarity": 0.5562499999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Goldendoodle",
+      "source1": "dogtime_breeds",
+      "id1": 394,
+      "name2": "Goldendoodle",
+      "source2": "chewy_breeds",
+      "id2": 579,
+      "similarity": 0.5617647058823529
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Pomeranian Cockapoo",
+      "source1": "dogtime_breeds",
+      "id1": 437,
+      "name2": "Pomeranian",
+      "source2": "akc_breeds",
+      "id2": 774,
+      "similarity": 0.5078947368421053
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Shepadoodle",
+      "source1": "dogtime_breeds",
+      "id1": 485,
+      "name2": "Belgian Shepadoodle",
+      "source2": "dogell_breeds",
+      "id2": 873,
+      "similarity": 0.5236842105263158
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Fox Terrier",
+      "source1": "dogtime_breeds",
+      "id1": 547,
+      "name2": "Smooth Fox Terrier",
+      "source2": "chewy_breeds",
+      "id2": 647,
+      "similarity": 0.6499999999999999
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Fox Terrier",
+      "source1": "dogtime_breeds",
+      "id1": 547,
+      "name2": "Wire Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 99,
+      "similarity": 0.6729166666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Fox Terrier",
+      "source1": "dogtime_breeds",
+      "id1": 547,
+      "name2": "Toy Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 112,
+      "similarity": 0.6866666666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Fox Terrier",
+      "source1": "dogtime_breeds",
+      "id1": 547,
+      "name2": "Miniature Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 239,
+      "similarity": 0.6238095238095238
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Fox Terrier",
+      "source1": "dogtime_breeds",
+      "id1": 547,
+      "name2": "Chilean Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 478,
+      "similarity": 0.6403508771929824
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Fox Terrier",
+      "source1": "dogtime_breeds",
+      "id1": 547,
+      "name2": "Welsh Mini Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 674,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Fox Terrier",
+      "source1": "dogtime_breeds",
+      "id1": 547,
+      "name2": "Welsh Wire Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 677,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Fox Terrier",
+      "source1": "dogtime_breeds",
+      "id1": 547,
+      "name2": "Welsh Toy Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 678,
+      "similarity": 0.5071428571428571
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Afaird Dog Breed Pictures Characteristics And Facts",
+      "source1": "dogtime_breeds",
+      "id1": 6,
+      "name2": "Affen Tzu Dog Breed Pictures Characteristics And Facts",
+      "source2": "dogtime_breeds",
+      "id2": 9,
+      "similarity": 0.648780487804878
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Alaskan Pit Bull Terrier",
+      "source1": "dogtime_breeds",
+      "id1": 43,
+      "name2": "American Pit Bull Terrier",
+      "source2": "chewy_breeds",
+      "id2": 507,
+      "similarity": 0.6599999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Alaskan Pit Bull Terrier",
+      "source1": "dogtime_breeds",
+      "id1": 43,
+      "name2": "Bull Terrier",
+      "source2": "chewy_breeds",
+      "id2": 541,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Alaskan Pit Bull Terrier",
+      "source1": "dogtime_breeds",
+      "id1": 43,
+      "name2": "Alaskan Pit Bull",
+      "source2": "dogell_breeds",
+      "id2": 648,
+      "similarity": 0.7249999999999999
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "American Boxer Foxhound",
+      "source1": "dogtime_breeds",
+      "id1": 48,
+      "name2": "American Foxhound",
+      "source2": "chewy_breeds",
+      "id2": 506,
+      "similarity": 0.6884057971014492
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "American Boxer Foxhound",
+      "source1": "dogtime_breeds",
+      "id1": 48,
+      "name2": "American Lab Foxhound",
+      "source2": "dogell_breeds",
+      "id2": 797,
+      "similarity": 0.5847826086956521
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Australian Bernedoodle",
+      "source1": "dogtime_breeds",
+      "id1": 95,
+      "name2": "Bernedoodle",
+      "source2": "chewy_breeds",
+      "id2": 523,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Australian Labradoodle",
+      "source1": "dogtime_breeds",
+      "id1": 98,
+      "name2": "Labradoodle",
+      "source2": "chewy_breeds",
+      "id2": 598,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Chi Chi",
+      "source1": "dogtime_breeds",
+      "id1": 221,
+      "name2": "Jack Chi",
+      "source2": "dogell_breeds",
+      "id2": 609,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Chi Chi",
+      "source1": "dogtime_breeds",
+      "id1": 221,
+      "name2": "Chi-Poo",
+      "source2": "dogell_breeds",
+      "id2": 611,
+      "similarity": 0.5214285714285714
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Chi Chi",
+      "source1": "dogtime_breeds",
+      "id1": 221,
+      "name2": "Aussie-Chi",
+      "source2": "dogell_breeds",
+      "id2": 810,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Chi Chi",
+      "source1": "dogtime_breeds",
+      "id1": 221,
+      "name2": "Bolo-chi",
+      "source2": "dogell_breeds",
+      "id2": 905,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Chilier 2",
+      "source1": "dogtime_breeds",
+      "id1": 223,
+      "name2": "Chilier",
+      "source2": "dogell_breeds",
+      "id2": 765,
+      "similarity": 0.5833333333333333
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Boston Terrier Pekingese Mix",
+      "source1": "dogtime_breeds",
+      "id1": 171,
+      "name2": "Boston Terrier",
+      "source2": "chewy_breeds",
+      "id2": 534,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Mountain Doodle",
+      "source1": "dogtime_breeds",
+      "id1": 313,
+      "name2": "Golden Mountain Dog",
+      "source2": "dogtime_breeds",
+      "id2": 312,
+      "similarity": 0.6712121212121211
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Bichon Frises",
+      "source1": "gooddog_breeds",
+      "id1": 11,
+      "name2": "Bichon Frise",
+      "source2": "akc_breeds",
+      "id2": 650,
+      "similarity": 0.5083333333333333
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Shih Tzus",
+      "source1": "gooddog_breeds",
+      "id1": 46,
+      "name2": "Shih Tzu",
+      "source2": "akc_breeds",
+      "id2": 804,
+      "similarity": 0.5
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Belgian Shepherd Dog (Groenendael)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 24,
+      "name2": "Belgian Shepherd Laekenois",
+      "source2": "dogell_breeds",
+      "id2": 211,
+      "similarity": 0.5642857142857143
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Bergamasco (Imp)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 28,
+      "name2": "Bergamasco",
+      "source2": "dogell_breeds",
+      "id2": 182,
+      "similarity": 0.5642857142857143
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Chihuahua (Smooth Coat)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 55,
+      "name2": "Chihuahua (Long Coat)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 54,
+      "similarity": 0.5785714285714285
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Dachshund (Miniature Long Haired)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 63,
+      "name2": "Dachshund (Long Haired)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 62,
+      "similarity": 0.7282258064516128
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Dachshund (Miniature Smooth Haired)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 64,
+      "name2": "Dachshund (Miniature Long Haired)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 63,
+      "similarity": 0.6745454545454546
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Dachshund (Miniature Wire Haired)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 65,
+      "name2": "Dachshund (Miniature Long Haired)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 63,
+      "similarity": 0.6812903225806451
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Dachshund (Miniature Wire Haired)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 65,
+      "name2": "Dachshund (Miniature Smooth Haired)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 64,
+      "similarity": 0.6654545454545454
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Dachshund (Smooth Haired)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 66,
+      "name2": "Dachshund (Long Haired)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 62,
+      "similarity": 0.5847826086956521
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Dachshund (Smooth Haired)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 66,
+      "name2": "Dachshund (Miniature Smooth Haired)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 64,
+      "similarity": 0.734090909090909
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Dachshund (Wire Haired)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 67,
+      "name2": "Dachshund (Long Haired)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 62,
+      "similarity": 0.5928571428571429
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Dachshund (Wire Haired)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 67,
+      "name2": "Dachshund (Miniature Wire Haired)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 65,
+      "similarity": 0.7282258064516128
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Dachshund (Wire Haired)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 67,
+      "name2": "Dachshund (Smooth Haired)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 66,
+      "similarity": 0.5717391304347825
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Entlebucher Mountain Dog (Imp)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 75,
+      "name2": "Entlebucher Mountain Dog",
+      "source2": "akc_breeds",
+      "id2": 706,
+      "similarity": 0.7166666666666666
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "German Spitz (Klein)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 88,
+      "name2": "German Spitz",
+      "source2": "akc_breeds",
+      "id2": 719,
+      "similarity": 0.6666666666666666
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "German Spitz (Mittel)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 89,
+      "name2": "German Spitz",
+      "source2": "akc_breeds",
+      "id2": 719,
+      "similarity": 0.6561403508771929
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "German Spitz (Mittel)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 89,
+      "name2": "German Spitz (Klein)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 88,
+      "similarity": 0.5552631578947368
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Griffon Fauve De Bretagne (Imp)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 100,
+      "name2": "Basset Fauve de Bretagne",
+      "source2": "akc_breeds",
+      "id2": 640,
+      "similarity": 0.5362068965517242
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Griffon Fauve De Bretagne (Imp)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 100,
+      "name2": "Griffon Fauve de Bretagne",
+      "source2": "dogell_breeds",
+      "id2": 362,
+      "similarity": 0.8186206896551723
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Griffon Fauve De Bretagne (Imp)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 100,
+      "name2": "Grand Fauve de Bretagne",
+      "source2": "dogell_breeds",
+      "id2": 394,
+      "similarity": 0.5568965517241379
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Hungarian Mudi (Imp)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 106,
+      "name2": "Hungarian Kuvasz (Imp)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 105,
+      "similarity": 0.575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Hungarian Wirehaired Vizsla",
+      "source1": "kennelclubuk_breeds",
+      "id1": 110,
+      "name2": "Wirehaired Vizsla",
+      "source2": "akc_breeds",
+      "id2": 830,
+      "similarity": 0.6555555555555554
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "King Charles Spaniel",
+      "source1": "kennelclubuk_breeds",
+      "id1": 126,
+      "name2": "Cavalier King Charles Spaniel",
+      "source2": "akc_breeds",
+      "id2": 677,
+      "similarity": 0.7285714285714284
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Russian Black Terrier",
+      "source1": "kennelclubuk_breeds",
+      "id1": 180,
+      "name2": "Black Russian Terrier",
+      "source2": "dogell_breeds",
+      "id2": 117,
+      "similarity": 0.8285714285714285
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Russian Black Terrier",
+      "source1": "kennelclubuk_breeds",
+      "id1": 180,
+      "name2": "Black Russian Wolfhound Terrier",
+      "source2": "dogell_breeds",
+      "id2": 894,
+      "similarity": 0.689516129032258
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Schnauzer",
+      "source1": "kennelclubuk_breeds",
+      "id1": 185,
+      "name2": "Giant Schnauzer",
+      "source2": "akc_breeds",
+      "id2": 721,
+      "similarity": 0.53
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Schnauzer",
+      "source1": "kennelclubuk_breeds",
+      "id1": 185,
+      "name2": "Standard Schnauzer",
+      "source2": "akc_breeds",
+      "id2": 814,
+      "similarity": 0.5
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Slovakian Rough Haired Pointer (Imp)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 194,
+      "name2": "Slovakian Rough-haired Pointer",
+      "source2": "dogell_breeds",
+      "id2": 542,
+      "similarity": 0.8247058823529412
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Small Munsterlander (Imp)s",
+      "source1": "kennelclubuk_breeds",
+      "id1": 195,
+      "name2": "Small Munsterlander",
+      "source2": "akc_breeds",
+      "id2": 810,
+      "similarity": 0.7144927536231883
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Small Munsterlander (Imp)s",
+      "source1": "kennelclubuk_breeds",
+      "id1": 195,
+      "name2": "Small Munsterlander Pointer",
+      "source2": "dogtime_breeds",
+      "id2": 504,
+      "similarity": 0.5833333333333333
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Swedish Lapphund (Imp)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 209,
+      "name2": "Swedish Lapphund",
+      "source2": "akc_breeds",
+      "id2": 816,
+      "similarity": 0.7066666666666666
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "White Swiss Shepherd Dog (Imp)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 221,
+      "name2": "White Shepherd",
+      "source2": "dogtime_breeds",
+      "id2": 544,
+      "similarity": 0.5249999999999999
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Xoloitzcuintle (Mex Hairless) Min (Imp)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 223,
+      "name2": "Xoloitzcuintle (Mex Hairless) Int (Imp)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 222,
+      "similarity": 0.7006451612903226
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Xoloitzcuintle (Mex Hairless) Std (Imp)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 224,
+      "name2": "Xoloitzcuintle (Mex Hairless) Int (Imp)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 222,
+      "similarity": 0.6909677419354838
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Xoloitzcuintle (Mex Hairless) Std (Imp)",
+      "source1": "kennelclubuk_breeds",
+      "id1": 224,
+      "name2": "Xoloitzcuintle (Mex Hairless) Min (Imp)",
+      "source2": "kennelclubuk_breeds",
+      "id2": 223,
+      "similarity": 0.6909677419354838
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Altman White English Bulldog",
+      "source1": "wagwalking_breeds",
+      "id1": 34,
+      "name2": "Bulldog (English Bulldog)",
+      "source2": "chewy_breeds",
+      "id2": 542,
+      "similarity": 0.5214285714285714
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Appenzeller Sennenhund (Mountain Dog)",
+      "source1": "wagwalking_breeds",
+      "id1": 77,
+      "name2": "Appenzeller Sennenhund",
+      "source2": "akc_breeds",
+      "id2": 633,
+      "similarity": 0.6795698924731183
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Barak (Bosnian Coarse-haired Hound)",
+      "source1": "wagwalking_breeds",
+      "id1": 112,
+      "name2": "Bosnian Coarse-haired Hound",
+      "source2": "dogell_breeds",
+      "id2": 250,
+      "similarity": 0.8054545454545454
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Barak (Bosnian Coarse-haired Hound)",
+      "source1": "wagwalking_breeds",
+      "id1": 112,
+      "name2": "Istrian Coarse-haired Hound",
+      "source2": "dogell_breeds",
+      "id2": 348,
+      "similarity": 0.5590909090909091
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Barak (Bosnian Coarse-haired Hound)",
+      "source1": "wagwalking_breeds",
+      "id1": 112,
+      "name2": "Styrian Coarse - haired Hound",
+      "source2": "dogell_breeds",
+      "id2": 549,
+      "similarity": 0.5590909090909091
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Irish Mastiff",
+      "source1": "wagwalking_breeds",
+      "id1": 771,
+      "name2": "Mastiff",
+      "source2": "akc_breeds",
+      "id2": 755,
+      "similarity": 0.5115384615384615
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Pit",
+      "source1": "wagwalking_breeds",
+      "id1": 219,
+      "name2": "Border Collie",
+      "source2": "akc_breeds",
+      "id2": 654,
+      "similarity": 0.696078431372549
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Pit",
+      "source1": "wagwalking_breeds",
+      "id1": 219,
+      "name2": "Border Collie Bernard",
+      "source2": "dogell_breeds",
+      "id2": 921,
+      "similarity": 0.55
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Pit",
+      "source1": "wagwalking_breeds",
+      "id1": 219,
+      "name2": "Border Collie Britt",
+      "source2": "dogell_breeds",
+      "id2": 922,
+      "similarity": 0.6026315789473684
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Pit",
+      "source1": "wagwalking_breeds",
+      "id1": 219,
+      "name2": "Border Collie Cocker",
+      "source2": "dogell_breeds",
+      "id2": 923,
+      "similarity": 0.5599999999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Pit",
+      "source1": "wagwalking_breeds",
+      "id1": 219,
+      "name2": "Border Collie Pyrenees",
+      "source2": "dogell_breeds",
+      "id2": 925,
+      "similarity": 0.5642857142857143
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Pit",
+      "source1": "wagwalking_breeds",
+      "id1": 219,
+      "name2": "Border Collie Lakeland",
+      "source2": "dogell_breeds",
+      "id2": 926,
+      "similarity": 0.5409090909090909
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Border Collie Pit",
+      "source1": "wagwalking_breeds",
+      "id1": 219,
+      "name2": "Border Malamute Collie",
+      "source2": "dogell_breeds",
+      "id2": 931,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Braque Francais Gascogne",
+      "source1": "wagwalking_breeds",
+      "id1": 281,
+      "name2": "Braque Francais Pyrenean",
+      "source2": "akc_breeds",
+      "id2": 662,
+      "similarity": 0.5456521739130434
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Braque Francais Gascogne",
+      "source1": "wagwalking_breeds",
+      "id1": 281,
+      "name2": "Braque Francais",
+      "source2": "dogell_breeds",
+      "id2": 280,
+      "similarity": 0.6492753623188405
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Bull-Aussie",
+      "source1": "wagwalking_breeds",
+      "id1": 305,
+      "name2": "American Bull-Aussie",
+      "source2": "dogell_breeds",
+      "id2": 778,
+      "similarity": 0.6316666666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Bull-Boxer",
+      "source1": "wagwalking_breeds",
+      "id1": 306,
+      "name2": "Boxer",
+      "source2": "akc_breeds",
+      "id2": 658,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Bull Chow Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 309,
+      "name2": "Bull Terrier",
+      "source2": "chewy_breeds",
+      "id2": 541,
+      "similarity": 0.6784313725490195
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Bull Daniff",
+      "source1": "wagwalking_breeds",
+      "id1": 310,
+      "name2": "Daniff",
+      "source2": "dogtime_breeds",
+      "id2": 261,
+      "similarity": 0.5136363636363636
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Bulldog Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 312,
+      "name2": "Schnauzer",
+      "source2": "kennelclubuk_breeds",
+      "id2": 185,
+      "similarity": 0.5088235294117647
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Bullhuahua",
+      "source1": "wagwalking_breeds",
+      "id1": 313,
+      "name2": "American Bullhuahua",
+      "source2": "dogell_breeds",
+      "id2": 784,
+      "similarity": 0.5078947368421053
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Bullhuahua",
+      "source1": "wagwalking_breeds",
+      "id1": 313,
+      "name2": "French Bullhuahua",
+      "source2": "dogtime_breeds",
+      "id2": 292,
+      "similarity": 0.5264705882352941
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Bullhuahua Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 314,
+      "name2": "Bullhuahua",
+      "source2": "wagwalking_breeds",
+      "id2": 313,
+      "similarity": 0.5166666666666666
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Bull Jack",
+      "source1": "wagwalking_breeds",
+      "id1": 315,
+      "name2": "American Bull-Jack",
+      "source2": "dogell_breeds",
+      "id2": 777,
+      "similarity": 0.6166666666666666
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Bully Pitsky",
+      "source1": "wagwalking_breeds",
+      "id1": 331,
+      "name2": "Pitsky",
+      "source2": "dogell_breeds",
+      "id2": 573,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Cao da Serra de Aires",
+      "source1": "wagwalking_breeds",
+      "id1": 346,
+      "name2": "Cão da Serra de Aires",
+      "source2": "dogell_breeds",
+      "id2": 495,
+      "similarity": 0.7516666666666666
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Cardigan Pembroke Corgi",
+      "source1": "wagwalking_breeds",
+      "id1": 349,
+      "name2": "Cardigan Welsh Corgi",
+      "source2": "akc_breeds",
+      "id2": 673,
+      "similarity": 0.558695652173913
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Carpathian Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 355,
+      "name2": "Romanian Carpathian Shepherd",
+      "source2": "akc_breeds",
+      "id2": 792,
+      "similarity": 0.6702380952380952
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Caucasian Shepherd (Mountain Dog)",
+      "source1": "wagwalking_breeds",
+      "id1": 360,
+      "name2": "Caucasian Shepherd Dog",
+      "source2": "akc_breeds",
+      "id2": 676,
+      "similarity": 0.6666666666666666
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Cav-A-Mo",
+      "source1": "wagwalking_breeds",
+      "id1": 370,
+      "name2": "Cav A Malt",
+      "source2": "dogtime_breeds",
+      "id2": 205,
+      "similarity": 0.5599999999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Cav-A-Mo",
+      "source1": "wagwalking_breeds",
+      "id1": 370,
+      "name2": "Cav A Jack",
+      "source2": "dogtime_breeds",
+      "id2": 206,
+      "similarity": 0.53
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Chi Apso",
+      "source1": "wagwalking_breeds",
+      "id1": 393,
+      "name2": "Chi Chi",
+      "source2": "dogtime_breeds",
+      "id2": 221,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Chow Hound",
+      "source1": "wagwalking_breeds",
+      "id1": 425,
+      "name2": "Chow Chow",
+      "source2": "akc_breeds",
+      "id2": 684,
+      "similarity": 0.53
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Chow Pei",
+      "source1": "wagwalking_breeds",
+      "id1": 426,
+      "name2": "Chow Chow",
+      "source2": "akc_breeds",
+      "id2": 684,
+      "similarity": 0.5166666666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Cock-A-Mo",
+      "source1": "wagwalking_breeds",
+      "id1": 439,
+      "name2": "Cav-A-Mo",
+      "source2": "wagwalking_breeds",
+      "id2": 370,
+      "similarity": 0.55
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Cock-A-Mo",
+      "source1": "wagwalking_breeds",
+      "id1": 439,
+      "name2": "Cock-A-Chon",
+      "source2": "wagwalking_breeds",
+      "id2": 437,
+      "similarity": 0.5681818181818181
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Cock-A-Tzu",
+      "source1": "wagwalking_breeds",
+      "id1": 442,
+      "name2": "Cock-A-Chon",
+      "source2": "wagwalking_breeds",
+      "id2": 437,
+      "similarity": 0.5409090909090909
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Cock-A-Tzu",
+      "source1": "wagwalking_breeds",
+      "id1": 442,
+      "name2": "Cock-A-Mo",
+      "source2": "wagwalking_breeds",
+      "id2": 439,
+      "similarity": 0.5599999999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Collie Pyrenees",
+      "source1": "wagwalking_breeds",
+      "id1": 454,
+      "name2": "Border Collie Pyrenees",
+      "source2": "dogell_breeds",
+      "id2": 925,
+      "similarity": 0.6666666666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Colonial Cocker Spaniel",
+      "source1": "wagwalking_breeds",
+      "id1": 455,
+      "name2": "English Cocker Spaniel",
+      "source2": "akc_breeds",
+      "id2": 703,
+      "similarity": 0.558695652173913
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Colonial Cocker Spaniel",
+      "source1": "wagwalking_breeds",
+      "id1": 455,
+      "name2": "Cocker Spaniel",
+      "source2": "akc_breeds",
+      "id2": 687,
+      "similarity": 0.6492753623188405
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Confetti Australian Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 458,
+      "name2": "Australian Shepherd",
+      "source2": "akc_breeds",
+      "id2": 636,
+      "similarity": 0.6702380952380952
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Confetti Australian Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 458,
+      "name2": "Miniature Australian Shepherd",
+      "source2": "dogell_breeds",
+      "id2": 365,
+      "similarity": 0.5775862068965517
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Confetti Australian Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 458,
+      "name2": "Teacup Australian Shepherd",
+      "source2": "dogell_breeds",
+      "id2": 496,
+      "similarity": 0.5642857142857143
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Coton-Beagle",
+      "source1": "wagwalking_breeds",
+      "id1": 472,
+      "name2": "Beagle",
+      "source2": "akc_breeds",
+      "id2": 641,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Coton Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 476,
+      "name2": "Schnauzer",
+      "source2": "kennelclubuk_breeds",
+      "id2": 185,
+      "similarity": 0.53
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Crested Chin",
+      "source1": "wagwalking_breeds",
+      "id1": 479,
+      "name2": "Chin Crested",
+      "source2": "wagwalking_breeds",
+      "id2": 403,
+      "similarity": 0.75
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Crested Havanese",
+      "source1": "wagwalking_breeds",
+      "id1": 481,
+      "name2": "Havanese",
+      "source2": "akc_breeds",
+      "id2": 730,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Crested Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 483,
+      "name2": "Schnauzer",
+      "source2": "kennelclubuk_breeds",
+      "id2": 185,
+      "similarity": 0.5088235294117647
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Dalmatian Heeler",
+      "source1": "wagwalking_breeds",
+      "id1": 502,
+      "name2": "Dalmatian",
+      "source2": "akc_breeds",
+      "id2": 694,
+      "similarity": 0.5187499999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Dalmatian Husky",
+      "source1": "wagwalking_breeds",
+      "id1": 503,
+      "name2": "Dalmatian",
+      "source2": "akc_breeds",
+      "id2": 694,
+      "similarity": 0.53
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Dalmatian Springer",
+      "source1": "wagwalking_breeds",
+      "id1": 504,
+      "name2": "Dalmatian",
+      "source2": "akc_breeds",
+      "id2": 694,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Doberman Greyhound",
+      "source1": "wagwalking_breeds",
+      "id1": 521,
+      "name2": "Greyhound",
+      "source2": "chewy_breeds",
+      "id2": 584,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Dobie Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 526,
+      "name2": "Schnauzer",
+      "source2": "kennelclubuk_breeds",
+      "id2": 185,
+      "similarity": 0.53
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Dogue de Boxer",
+      "source1": "wagwalking_breeds",
+      "id1": 534,
+      "name2": "Dogue de Bordeaux",
+      "source2": "akc_breeds",
+      "id2": 699,
+      "similarity": 0.5617647058823529
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Doxie-Chon",
+      "source1": "wagwalking_breeds",
+      "id1": 544,
+      "name2": "Doxie-Chin",
+      "source2": "wagwalking_breeds",
+      "id2": 543,
+      "similarity": 0.5033333333333333
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Doxie-Pit",
+      "source1": "wagwalking_breeds",
+      "id1": 547,
+      "name2": "Doxie-Pin",
+      "source2": "wagwalking_breeds",
+      "id2": 546,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "EngAm Bulldog",
+      "source1": "wagwalking_breeds",
+      "id1": 562,
+      "name2": "Bulldog",
+      "source2": "dogell_breeds",
+      "id2": 5,
+      "similarity": 0.5115384615384615
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Eng-A-Poo",
+      "source1": "wagwalking_breeds",
+      "id1": 563,
+      "name2": "Jack A Poo",
+      "source2": "dogtime_breeds",
+      "id2": 345,
+      "similarity": 0.53
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "English Boston-Bulldog",
+      "source1": "wagwalking_breeds",
+      "id1": 566,
+      "name2": "Bulldog (English Bulldog)",
+      "source2": "chewy_breeds",
+      "id2": 542,
+      "similarity": 0.5971014492753622
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "English Boston-Bulldog",
+      "source1": "wagwalking_breeds",
+      "id1": 566,
+      "name2": "Old English Bulldog",
+      "source2": "dogell_breeds",
+      "id2": 494,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Bull Dane",
+      "source1": "wagwalking_breeds",
+      "id1": 567,
+      "name2": "American Bull Dane",
+      "source2": "dogell_breeds",
+      "id2": 786,
+      "similarity": 0.5333333333333333
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "English Bulldog Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 568,
+      "name2": "Bulldog (English Bulldog)",
+      "source2": "chewy_breeds",
+      "id2": 542,
+      "similarity": 0.5579710144927535
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Bulldog Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 568,
+      "name2": "English White Terrier",
+      "source2": "dogell_breeds",
+      "id2": 532,
+      "similarity": 0.558695652173913
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Bull Springer",
+      "source1": "wagwalking_breeds",
+      "id1": 569,
+      "name2": "English Springer Spaniel",
+      "source2": "akc_breeds",
+      "id2": 705,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Bull Springer",
+      "source1": "wagwalking_breeds",
+      "id1": 569,
+      "name2": "English Bull Dane",
+      "source2": "wagwalking_breeds",
+      "id2": 567,
+      "similarity": 0.5642857142857143
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Bull Staffy",
+      "source1": "wagwalking_breeds",
+      "id1": 570,
+      "name2": "American Bull Staffy",
+      "source2": "dogell_breeds",
+      "id2": 781,
+      "similarity": 0.5449999999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "English Bull Staffy",
+      "source1": "wagwalking_breeds",
+      "id1": 570,
+      "name2": "English Bull Dane",
+      "source2": "wagwalking_breeds",
+      "id2": 567,
+      "similarity": 0.5710526315789474
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Bull Staffy",
+      "source1": "wagwalking_breeds",
+      "id1": 570,
+      "name2": "English Bull Springer",
+      "source2": "wagwalking_breeds",
+      "id2": 569,
+      "similarity": 0.55
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Bull-Walker",
+      "source1": "wagwalking_breeds",
+      "id1": 571,
+      "name2": "English Bull Dane",
+      "source2": "wagwalking_breeds",
+      "id2": 567,
+      "similarity": 0.5868421052631578
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Bull-Walker",
+      "source1": "wagwalking_breeds",
+      "id1": 571,
+      "name2": "English Bull Springer",
+      "source2": "wagwalking_breeds",
+      "id2": 569,
+      "similarity": 0.5642857142857143
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Bull-Walker",
+      "source1": "wagwalking_breeds",
+      "id1": 571,
+      "name2": "English Bull Staffy",
+      "source2": "wagwalking_breeds",
+      "id2": 570,
+      "similarity": 0.5552631578947368
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Bully Staffy Bull Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 573,
+      "name2": "American Bully Staffy Bull Terrier",
+      "source2": "dogell_breeds",
+      "id2": 787,
+      "similarity": 0.7049019607843137
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Bully Staffy Bull Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 573,
+      "name2": "English Bull Staffy",
+      "source2": "wagwalking_breeds",
+      "id2": 570,
+      "similarity": 0.5927272727272727
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "English Cotralian",
+      "source1": "wagwalking_breeds",
+      "id1": 576,
+      "name2": "Cotralian",
+      "source2": "wagwalking_breeds",
+      "id2": 478,
+      "similarity": 0.5088235294117647
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "English Lhasa Bull",
+      "source1": "wagwalking_breeds",
+      "id1": 579,
+      "name2": "English Bull Dane",
+      "source2": "wagwalking_breeds",
+      "id2": 567,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Neo Bull",
+      "source1": "wagwalking_breeds",
+      "id1": 582,
+      "name2": "American Neo Bull",
+      "source2": "dogell_breeds",
+      "id2": 800,
+      "similarity": 0.5264705882352941
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "English Neo Bull",
+      "source1": "wagwalking_breeds",
+      "id1": 582,
+      "name2": "English Bull Dane",
+      "source2": "wagwalking_breeds",
+      "id2": 567,
+      "similarity": 0.5088235294117647
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Neo Bull",
+      "source1": "wagwalking_breeds",
+      "id1": 582,
+      "name2": "English Bull-Walker",
+      "source2": "wagwalking_breeds",
+      "id2": 571,
+      "similarity": 0.5078947368421053
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Neo Bull",
+      "source1": "wagwalking_breeds",
+      "id1": 582,
+      "name2": "English Lhasa Bull",
+      "source2": "wagwalking_breeds",
+      "id2": 579,
+      "similarity": 0.5666666666666667
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Toy Cocker Spaniel",
+      "source1": "wagwalking_breeds",
+      "id1": 590,
+      "name2": "English Cocker Spaniel",
+      "source2": "akc_breeds",
+      "id2": 703,
+      "similarity": 0.7788461538461537
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Toy Cocker Spaniel",
+      "source1": "wagwalking_breeds",
+      "id1": 590,
+      "name2": "Cocker Spaniel",
+      "source2": "akc_breeds",
+      "id2": 687,
+      "similarity": 0.5115384615384615
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Toy Cocker Spaniel",
+      "source1": "wagwalking_breeds",
+      "id1": 590,
+      "name2": "English Toy Spaniel",
+      "source2": "dogell_breeds",
+      "id2": 134,
+      "similarity": 0.7442307692307691
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Toy Griffon",
+      "source1": "wagwalking_breeds",
+      "id1": 591,
+      "name2": "English Toy Spaniel",
+      "source2": "dogell_breeds",
+      "id2": 134,
+      "similarity": 0.5394736842105263
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Toy Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 593,
+      "name2": "Toy Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 112,
+      "similarity": 0.5078947368421053
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Toy Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 593,
+      "name2": "English Toy Spaniel",
+      "source2": "dogell_breeds",
+      "id2": 134,
+      "similarity": 0.5710526315789474
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Toy Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 593,
+      "name2": "Old English Terrier",
+      "source2": "dogell_breeds",
+      "id2": 294,
+      "similarity": 0.5236842105263158
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Toy Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 593,
+      "name2": "English Toy Terrier (Black & Tan)",
+      "source2": "dogell_breeds",
+      "id2": 503,
+      "similarity": 0.616551724137931
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "English Toy Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 593,
+      "name2": "English White Terrier",
+      "source2": "dogell_breeds",
+      "id2": 532,
+      "similarity": 0.5785714285714285
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Toy Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 593,
+      "name2": "Toy Pom Terrier",
+      "source2": "dogell_breeds",
+      "id2": 759,
+      "similarity": 0.5078947368421053
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Toy Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 593,
+      "name2": "English Bulldog Terrier",
+      "source2": "wagwalking_breeds",
+      "id2": 568,
+      "similarity": 0.5717391304347825
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "English Toy Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 593,
+      "name2": "English Toy Griffon",
+      "source2": "wagwalking_breeds",
+      "id2": 591,
+      "similarity": 0.5394736842105263
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Eskimo Chi",
+      "source1": "wagwalking_breeds",
+      "id1": 598,
+      "name2": "Chi Chi",
+      "source2": "dogtime_breeds",
+      "id2": 221,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Fo-Tzu",
+      "source1": "wagwalking_breeds",
+      "id1": 613,
+      "name2": "Wire Fo-Tzu",
+      "source2": "dogell_breeds",
+      "id2": 700,
+      "similarity": 0.6303030303030303
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Fo-Tzu",
+      "source1": "wagwalking_breeds",
+      "id1": 613,
+      "name2": "Toy Fo-Tzu",
+      "source2": "dogell_breeds",
+      "id2": 748,
+      "similarity": 0.6466666666666666
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Foxingese",
+      "source1": "wagwalking_breeds",
+      "id1": 615,
+      "name2": "Wire Foxingese",
+      "source2": "dogell_breeds",
+      "id2": 705,
+      "similarity": 0.5428571428571428
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Foxingese",
+      "source1": "wagwalking_breeds",
+      "id1": 615,
+      "name2": "Toy Foxingese",
+      "source2": "dogell_breeds",
+      "id2": 752,
+      "similarity": 0.5576923076923077
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Foxy Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 617,
+      "name2": "Rat Terrier",
+      "source2": "chewy_breeds",
+      "id2": 632,
+      "similarity": 0.6729166666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Foxy Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 617,
+      "name2": "Wire Foxy Rat Terrier",
+      "source2": "dogell_breeds",
+      "id2": 708,
+      "similarity": 0.7535714285714284
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Foxy Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 617,
+      "name2": "Toy Foxy Rat Terrier",
+      "source2": "dogell_breeds",
+      "id2": 758,
+      "similarity": 0.7649999999999999
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Foxy Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 617,
+      "name2": "Bluetick Rat Terrier",
+      "source2": "dogell_breeds",
+      "id2": 901,
+      "similarity": 0.53
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Foxy Russell",
+      "source1": "wagwalking_breeds",
+      "id1": 618,
+      "name2": "Wire Foxy Russell",
+      "source2": "dogell_breeds",
+      "id2": 710,
+      "similarity": 0.6784313725490195
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Foxy Russell",
+      "source1": "wagwalking_breeds",
+      "id1": 618,
+      "name2": "Toy Foxy Russell",
+      "source2": "dogell_breeds",
+      "id2": 753,
+      "similarity": 0.6916666666666667
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "French Bull Dane",
+      "source1": "wagwalking_breeds",
+      "id1": 621,
+      "name2": "American Bull Dane",
+      "source2": "dogell_breeds",
+      "id2": 786,
+      "similarity": 0.55
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "French Bull Dane",
+      "source1": "wagwalking_breeds",
+      "id1": 621,
+      "name2": "English Bull Dane",
+      "source2": "wagwalking_breeds",
+      "id2": 567,
+      "similarity": 0.5441176470588235
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "French Bull Jack",
+      "source1": "wagwalking_breeds",
+      "id1": 624,
+      "name2": "American Bull-Jack",
+      "source2": "dogell_breeds",
+      "id2": 777,
+      "similarity": 0.55
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "French Bull Jack",
+      "source1": "wagwalking_breeds",
+      "id1": 624,
+      "name2": "Bull Jack",
+      "source2": "wagwalking_breeds",
+      "id2": 315,
+      "similarity": 0.6354166666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "French Bull Jack",
+      "source1": "wagwalking_breeds",
+      "id1": 624,
+      "name2": "French Bull Dane",
+      "source2": "wagwalking_breeds",
+      "id2": 621,
+      "similarity": 0.59375
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "French Bulloxer",
+      "source1": "wagwalking_breeds",
+      "id1": 625,
+      "name2": "Bulloxer",
+      "source2": "wagwalking_breeds",
+      "id2": 321,
+      "similarity": 0.51
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "French Bull Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 626,
+      "name2": "Bull Terrier",
+      "source2": "chewy_breeds",
+      "id2": 541,
+      "similarity": 0.5065217391304347
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "French Bull Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 626,
+      "name2": "American French Bull Terrier",
+      "source2": "dogell_breeds",
+      "id2": 793,
+      "similarity": 0.5807142857142857
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "French Bull Tzu",
+      "source1": "wagwalking_breeds",
+      "id1": 627,
+      "name2": "French Bull Dane",
+      "source2": "wagwalking_breeds",
+      "id2": 621,
+      "similarity": 0.575
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "French Bull Tzu",
+      "source1": "wagwalking_breeds",
+      "id1": 627,
+      "name2": "French Bull Jack",
+      "source2": "wagwalking_breeds",
+      "id2": 624,
+      "similarity": 0.575
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "French Bull Weiner",
+      "source1": "wagwalking_breeds",
+      "id1": 629,
+      "name2": "French Bull Dane",
+      "source2": "wagwalking_breeds",
+      "id2": 621,
+      "similarity": 0.5833333333333333
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "French Bull Weiner",
+      "source1": "wagwalking_breeds",
+      "id1": 629,
+      "name2": "French Bull Jack",
+      "source2": "wagwalking_breeds",
+      "id2": 624,
+      "similarity": 0.55
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "French Bull Weiner",
+      "source1": "wagwalking_breeds",
+      "id1": 629,
+      "name2": "French Bull Tzu",
+      "source2": "wagwalking_breeds",
+      "id2": 627,
+      "similarity": 0.55
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "French Masti-Bull",
+      "source1": "wagwalking_breeds",
+      "id1": 636,
+      "name2": "American Masti-Bull",
+      "source2": "dogell_breeds",
+      "id2": 798,
+      "similarity": 0.5552631578947368
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "German Anatolian Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 645,
+      "name2": "German Shepherd Dog",
+      "source2": "akc_breeds",
+      "id2": 717,
+      "similarity": 0.6466666666666666
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Anatolian Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 645,
+      "name2": "Anatolian Shepherd Dog",
+      "source2": "akc_breeds",
+      "id2": 632,
+      "similarity": 0.6826666666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "German Australian Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 646,
+      "name2": "German Shepherd Dog",
+      "source2": "akc_breeds",
+      "id2": 717,
+      "similarity": 0.6397435897435897
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Australian Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 646,
+      "name2": "Australian Shepherd",
+      "source2": "akc_breeds",
+      "id2": 636,
+      "similarity": 0.6858974358974359
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Australian Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 646,
+      "name2": "Old German Shepherd Dog",
+      "source2": "dogell_breeds",
+      "id2": 283,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Australian Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 646,
+      "name2": "Miniature Australian Shepherd",
+      "source2": "dogell_breeds",
+      "id2": 365,
+      "similarity": 0.5672413793103448
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Australian Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 646,
+      "name2": "Teacup Australian Shepherd",
+      "source2": "dogell_breeds",
+      "id2": 496,
+      "similarity": 0.5923076923076923
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Australian Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 646,
+      "name2": "Australian Shepherd Husky",
+      "source2": "dogtime_breeds",
+      "id2": 103,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Australian Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 646,
+      "name2": "Confetti Australian Shepherd",
+      "source2": "wagwalking_breeds",
+      "id2": 458,
+      "similarity": 0.5642857142857143
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Australian Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 646,
+      "name2": "German Anatolian Shepherd",
+      "source2": "wagwalking_breeds",
+      "id2": 645,
+      "similarity": 0.6038461538461538
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Hund Pointer",
+      "source1": "wagwalking_breeds",
+      "id1": 648,
+      "name2": "German Longhaired Pointer",
+      "source2": "akc_breeds",
+      "id2": 715,
+      "similarity": 0.5539999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Hund Pointer",
+      "source1": "wagwalking_breeds",
+      "id1": 648,
+      "name2": "German Shorthaired Pointer",
+      "source2": "akc_breeds",
+      "id2": 718,
+      "similarity": 0.5461538461538461
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Hund Pointer",
+      "source1": "wagwalking_breeds",
+      "id1": 648,
+      "name2": "German Wirehaired Pointer",
+      "source2": "akc_breeds",
+      "id2": 720,
+      "similarity": 0.5539999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Hund Pointer",
+      "source1": "wagwalking_breeds",
+      "id1": 648,
+      "name2": "German Roughhaired Pointer",
+      "source2": "dogell_breeds",
+      "id2": 209,
+      "similarity": 0.5461538461538461
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Shorthaired Lab",
+      "source1": "wagwalking_breeds",
+      "id1": 655,
+      "name2": "German Shorthaired Pointer",
+      "source2": "akc_breeds",
+      "id2": 718,
+      "similarity": 0.5692307692307692
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "German Shorthaired Pointerpoodle",
+      "source1": "wagwalking_breeds",
+      "id1": 657,
+      "name2": "German Shorthaired Pointer",
+      "source2": "akc_breeds",
+      "id2": 718,
+      "similarity": 0.59375
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "German Shorthaired Pointerpoodle",
+      "source1": "wagwalking_breeds",
+      "id1": 657,
+      "name2": "German Shorthaired Lab",
+      "source2": "wagwalking_breeds",
+      "id2": 655,
+      "similarity": 0.528125
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "German Shorthaired Sprointer",
+      "source1": "wagwalking_breeds",
+      "id1": 658,
+      "name2": "German Shorthaired Pointer",
+      "source2": "akc_breeds",
+      "id2": 718,
+      "similarity": 0.6285714285714286
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "German Shorthaired Sprointer",
+      "source1": "wagwalking_breeds",
+      "id1": 658,
+      "name2": "German Shorthaired Lab",
+      "source2": "wagwalking_breeds",
+      "id2": 655,
+      "similarity": 0.5535714285714286
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "German Shorthaired Sprointer",
+      "source1": "wagwalking_breeds",
+      "id1": 658,
+      "name2": "German Shorthaired Pointerpoodle",
+      "source2": "wagwalking_breeds",
+      "id2": 657,
+      "similarity": 0.575
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "German Shorthaired Weimaraner",
+      "source1": "wagwalking_breeds",
+      "id1": 659,
+      "name2": "German Shorthaired Pointer",
+      "source2": "akc_breeds",
+      "id2": 718,
+      "similarity": 0.5775862068965517
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Shorthaired Weimaraner",
+      "source1": "wagwalking_breeds",
+      "id1": 659,
+      "name2": "German Shorthaired Lab",
+      "source2": "wagwalking_breeds",
+      "id2": 655,
+      "similarity": 0.5568965517241379
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Shorthaired Weimaraner",
+      "source1": "wagwalking_breeds",
+      "id1": 659,
+      "name2": "German Shorthaired Pointerpoodle",
+      "source2": "wagwalking_breeds",
+      "id2": 657,
+      "similarity": 0.546875
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Shorthaired Weimaraner",
+      "source1": "wagwalking_breeds",
+      "id1": 659,
+      "name2": "German Shorthaired Sprointer",
+      "source2": "wagwalking_breeds",
+      "id2": 658,
+      "similarity": 0.5672413793103448
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Wirehaired Lab",
+      "source1": "wagwalking_breeds",
+      "id1": 663,
+      "name2": "German Wirehaired Pointer",
+      "source2": "akc_breeds",
+      "id2": 720,
+      "similarity": 0.566
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "German Wirehaired Lab",
+      "source1": "wagwalking_breeds",
+      "id1": 663,
+      "name2": "German Shorthaired Lab",
+      "source2": "wagwalking_breeds",
+      "id2": 655,
+      "similarity": 0.5954545454545455
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "German Wirehaired Pointing Vizsla",
+      "source1": "wagwalking_breeds",
+      "id1": 665,
+      "name2": "Wirehaired Vizsla",
+      "source2": "akc_breeds",
+      "id2": 830,
+      "similarity": 0.5045454545454545
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Wirehaired Pointing Wolfhound",
+      "source1": "wagwalking_breeds",
+      "id1": 666,
+      "name2": "German Wirehaired Pointing Vizsla",
+      "source2": "wagwalking_breeds",
+      "id2": 665,
+      "similarity": 0.645
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Wirehaired Sprointer",
+      "source1": "wagwalking_breeds",
+      "id1": 667,
+      "name2": "German Wirehaired Pointer",
+      "source2": "akc_breeds",
+      "id2": 720,
+      "similarity": 0.6277777777777778
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "German Wirehaired Sprointer",
+      "source1": "wagwalking_breeds",
+      "id1": 667,
+      "name2": "German Shorthaired Sprointer",
+      "source2": "wagwalking_breeds",
+      "id2": 658,
+      "similarity": 0.6071428571428572
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "German Wirehaired Sprointer",
+      "source1": "wagwalking_breeds",
+      "id1": 667,
+      "name2": "German Wirehaired Lab",
+      "source2": "wagwalking_breeds",
+      "id2": 663,
+      "similarity": 0.55
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Giant Border Schnollie",
+      "source1": "wagwalking_breeds",
+      "id1": 668,
+      "name2": "Border Schnollie",
+      "source2": "dogell_breeds",
+      "id2": 936,
+      "similarity": 0.6848484848484848
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Giant Irish Wolf Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 669,
+      "name2": "Giant Schnauzer",
+      "source2": "akc_breeds",
+      "id2": 721,
+      "similarity": 0.523076923076923
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Giant Schnoodle",
+      "source1": "wagwalking_breeds",
+      "id1": 671,
+      "name2": "Schnoodle",
+      "source2": "dogell_breeds",
+      "id2": 589,
+      "similarity": 0.53
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Giant Wire Hair Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 673,
+      "name2": "Giant Schnauzer",
+      "source2": "akc_breeds",
+      "id2": 721,
+      "similarity": 0.53
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Golden Akita Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 677,
+      "name2": "Golden Retriever",
+      "source2": "akc_breeds",
+      "id2": 722,
+      "similarity": 0.6848484848484848
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Akita Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 677,
+      "name2": "Golden Cocker Retriever",
+      "source2": "dogtime_breeds",
+      "id2": 311,
+      "similarity": 0.5717391304347825
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Border Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 679,
+      "name2": "Golden Retriever",
+      "source2": "akc_breeds",
+      "id2": 722,
+      "similarity": 0.6753623188405796
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Border Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 679,
+      "name2": "Golden Cocker Retriever",
+      "source2": "dogtime_breeds",
+      "id2": 311,
+      "similarity": 0.6108695652173912
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Border Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 679,
+      "name2": "Golden Akita Retriever",
+      "source2": "wagwalking_breeds",
+      "id2": 677,
+      "similarity": 0.5717391304347825
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Bullmastiff Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 681,
+      "name2": "Golden Retriever",
+      "source2": "akc_breeds",
+      "id2": 722,
+      "similarity": 0.638095238095238
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Bullmastiff Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 681,
+      "name2": "Golden Cocker Retriever",
+      "source2": "dogtime_breeds",
+      "id2": 311,
+      "similarity": 0.5321428571428571
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Bullmastiff Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 681,
+      "name2": "Golden Akita Retriever",
+      "source2": "wagwalking_breeds",
+      "id2": 677,
+      "similarity": 0.5535714285714286
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Bullmastiff Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 681,
+      "name2": "Golden Border Retriever",
+      "source2": "wagwalking_breeds",
+      "id2": 679,
+      "similarity": 0.5428571428571428
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Chow Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 683,
+      "name2": "Golden Retriever",
+      "source2": "akc_breeds",
+      "id2": 722,
+      "similarity": 0.6952380952380952
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Chow Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 683,
+      "name2": "Golden Cocker Retriever",
+      "source2": "dogtime_breeds",
+      "id2": 311,
+      "similarity": 0.5847826086956521
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Chow Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 683,
+      "name2": "Golden Retriever Corgi",
+      "source2": "dogtime_breeds",
+      "id2": 315,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Chow Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 683,
+      "name2": "Golden Akita Retriever",
+      "source2": "wagwalking_breeds",
+      "id2": 677,
+      "similarity": 0.5818181818181818
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Chow Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 683,
+      "name2": "Golden Border Retriever",
+      "source2": "wagwalking_breeds",
+      "id2": 679,
+      "similarity": 0.5717391304347825
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Chow Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 683,
+      "name2": "Golden Bullmastiff Retriever",
+      "source2": "wagwalking_breeds",
+      "id2": 681,
+      "similarity": 0.5321428571428571
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Rottie Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 696,
+      "name2": "Golden Retriever",
+      "source2": "akc_breeds",
+      "id2": 722,
+      "similarity": 0.6753623188405796
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Rottie Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 696,
+      "name2": "Golden Cocker Retriever",
+      "source2": "dogtime_breeds",
+      "id2": 311,
+      "similarity": 0.5847826086956521
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Rottie Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 696,
+      "name2": "Golden Retriever Corgi",
+      "source2": "dogtime_breeds",
+      "id2": 315,
+      "similarity": 0.5065217391304347
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Golden Rottie Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 696,
+      "name2": "Golden Akita Retriever",
+      "source2": "wagwalking_breeds",
+      "id2": 677,
+      "similarity": 0.5847826086956521
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Rottie Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 696,
+      "name2": "Golden Border Retriever",
+      "source2": "wagwalking_breeds",
+      "id2": 679,
+      "similarity": 0.5847826086956521
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Rottie Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 696,
+      "name2": "Golden Bullmastiff Retriever",
+      "source2": "wagwalking_breeds",
+      "id2": 681,
+      "similarity": 0.5535714285714286
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Golden Rottie Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 696,
+      "name2": "Golden Chow Retriever",
+      "source2": "wagwalking_breeds",
+      "id2": 683,
+      "similarity": 0.5717391304347825
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Greater Swiss Mountain Dane",
+      "source1": "wagwalking_breeds",
+      "id1": 715,
+      "name2": "Greater Swiss Mountain Dog",
+      "source2": "akc_breeds",
+      "id2": 727,
+      "similarity": 0.7694444444444444
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Gran Mastin de Borinquen",
+      "source1": "wagwalking_breeds",
+      "id1": 707,
+      "name2": "Gran Mastín de Borínquen",
+      "source2": "dogell_breeds",
+      "id2": 544,
+      "similarity": 0.5083333333333333
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Greater Swiss Rottweiler",
+      "source1": "wagwalking_breeds",
+      "id1": 716,
+      "name2": "Greater Swiss Mountain Dog",
+      "source2": "akc_breeds",
+      "id2": 727,
+      "similarity": 0.55
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Great Golden Dane",
+      "source1": "wagwalking_breeds",
+      "id1": 717,
+      "name2": "Great Dane",
+      "source2": "akc_breeds",
+      "id2": 725,
+      "similarity": 0.6431372549019607
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Griffon Bleu de Gascogne",
+      "source1": "wagwalking_breeds",
+      "id1": 728,
+      "name2": "Basset Bleu de Gascogne",
+      "source2": "dogell_breeds",
+      "id2": 377,
+      "similarity": 0.6325
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Griffon Bleu de Gascogne",
+      "source1": "wagwalking_breeds",
+      "id1": 728,
+      "name2": "Bleu de Gascogne, Petit",
+      "source2": "dogell_breeds",
+      "id2": 449,
+      "similarity": 0.5449999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Griffon Bleu de Gascogne",
+      "source1": "wagwalking_breeds",
+      "id1": 728,
+      "name2": "Grand Bleu de Gascogne",
+      "source2": "dogell_breeds",
+      "id2": 489,
+      "similarity": 0.6575
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Irish Dobe Setter",
+      "source1": "wagwalking_breeds",
+      "id1": 769,
+      "name2": "Irish Setter",
+      "source2": "akc_breeds",
+      "id2": 734,
+      "similarity": 0.6784313725490195
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Irish Wolf Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 779,
+      "name2": "Giant Irish Wolf Schnauzer",
+      "source2": "wagwalking_breeds",
+      "id2": 669,
+      "similarity": 0.7557692307692306
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Jack-A-Bee",
+      "source1": "wagwalking_breeds",
+      "id1": 794,
+      "name2": "Jack A Poo",
+      "source2": "dogtime_breeds",
+      "id2": 345,
+      "similarity": 0.5599999999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Jack-A-Bee",
+      "source1": "wagwalking_breeds",
+      "id1": 794,
+      "name2": "Elk-a-Bee",
+      "source2": "wagwalking_breeds",
+      "id2": 558,
+      "similarity": 0.5599999999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Jack-A-Ranian",
+      "source1": "wagwalking_breeds",
+      "id1": 796,
+      "name2": "Bichon-A-Ranian",
+      "source2": "dogell_breeds",
+      "id2": 884,
+      "similarity": 0.55
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Jack-A-Ranian",
+      "source1": "wagwalking_breeds",
+      "id1": 796,
+      "name2": "Jack A Poo",
+      "source2": "dogtime_breeds",
+      "id2": 345,
+      "similarity": 0.5115384615384615
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Jack-A-Ranian",
+      "source1": "wagwalking_breeds",
+      "id1": 796,
+      "name2": "Jack-A-Bee",
+      "source2": "wagwalking_breeds",
+      "id2": 794,
+      "similarity": 0.5115384615384615
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Jack Highland Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 798,
+      "name2": "Jack Russell Terrier",
+      "source2": "chewy_breeds",
+      "id2": 592,
+      "similarity": 0.5357142857142857
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Jack-Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 800,
+      "name2": "Rat Terrier",
+      "source2": "chewy_breeds",
+      "id2": 632,
+      "similarity": 0.6729166666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Jack-Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 800,
+      "name2": "Jack Russell Terrier",
+      "source2": "chewy_breeds",
+      "id2": 592,
+      "similarity": 0.5599999999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Jack-Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 800,
+      "name2": "Bluetick Rat Terrier",
+      "source2": "dogell_breeds",
+      "id2": 901,
+      "similarity": 0.5599999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Jack-Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 800,
+      "name2": "Bully Jack Terrier",
+      "source2": "wagwalking_breeds",
+      "id2": 328,
+      "similarity": 0.5166666666666666
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Jack-Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 800,
+      "name2": "Foxy Rat Terrier",
+      "source2": "wagwalking_breeds",
+      "id2": 617,
+      "similarity": 0.575
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Jack-Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 800,
+      "name2": "Jack Highland Terrier",
+      "source2": "wagwalking_breeds",
+      "id2": 798,
+      "similarity": 0.55
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "King Charles Yorkie",
+      "source1": "wagwalking_breeds",
+      "id1": 828,
+      "name2": "King Charles Spaniel",
+      "source2": "kennelclubuk_breeds",
+      "id2": 126,
+      "similarity": 0.5710526315789474
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Kerry Blue Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 825,
+      "name2": "Kerry Blue Terrier",
+      "source2": "chewy_breeds",
+      "id2": 595,
+      "similarity": 0.5449999999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "King Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 831,
+      "name2": "Schnauzer",
+      "source2": "kennelclubuk_breeds",
+      "id2": 185,
+      "similarity": 0.5428571428571428
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Labradoodle Miniature",
+      "source1": "wagwalking_breeds",
+      "id1": 859,
+      "name2": "Labradoodle",
+      "source2": "chewy_breeds",
+      "id2": 598,
+      "similarity": 0.5071428571428571
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Malinois Greyhound",
+      "source1": "wagwalking_breeds",
+      "id1": 894,
+      "name2": "Greyhound",
+      "source2": "chewy_breeds",
+      "id2": 584,
+      "similarity": 0.5088235294117647
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Masti-Bull",
+      "source1": "wagwalking_breeds",
+      "id1": 911,
+      "name2": "American Masti-Bull",
+      "source2": "dogell_breeds",
+      "id2": 798,
+      "similarity": 0.6245614035087719
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Masti-Bull",
+      "source1": "wagwalking_breeds",
+      "id1": 911,
+      "name2": "French Masti-Bull",
+      "source2": "wagwalking_breeds",
+      "id2": 636,
+      "similarity": 0.6431372549019607
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Miniature Aussiedoodle",
+      "source1": "wagwalking_breeds",
+      "id1": 922,
+      "name2": "Aussiedoodle",
+      "source2": "chewy_breeds",
+      "id2": 510,
+      "similarity": 0.5136363636363636
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Miniature Border Schnollie",
+      "source1": "wagwalking_breeds",
+      "id1": 923,
+      "name2": "Border Schnollie",
+      "source2": "dogell_breeds",
+      "id2": 936,
+      "similarity": 0.6512820512820512
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Miniature Border Schnollie",
+      "source1": "wagwalking_breeds",
+      "id1": 923,
+      "name2": "Giant Border Schnollie",
+      "source2": "wagwalking_breeds",
+      "id2": 668,
+      "similarity": 0.5692307692307692
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Miniature French Bull Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 928,
+      "name2": "Miniature Bull Terrier",
+      "source2": "dogell_breeds",
+      "id2": 116,
+      "similarity": 0.7525862068965516
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Miniature French Bull Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 928,
+      "name2": "American French Bull Terrier",
+      "source2": "dogell_breeds",
+      "id2": 793,
+      "similarity": 0.6372413793103449
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Miniature French Bull Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 928,
+      "name2": "French Bull Rat Terrier",
+      "source2": "wagwalking_breeds",
+      "id2": 626,
+      "similarity": 0.5751724137931034
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Miniature French Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 929,
+      "name2": "Miniature Schnauzer",
+      "source2": "akc_breeds",
+      "id2": 758,
+      "similarity": 0.6858974358974359
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Miniature Goldendoodle",
+      "source1": "wagwalking_breeds",
+      "id1": 930,
+      "name2": "Goldendoodle",
+      "source2": "chewy_breeds",
+      "id2": 579,
+      "similarity": 0.5136363636363636
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Miniature Golden Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 931,
+      "name2": "Golden Retriever",
+      "source2": "akc_breeds",
+      "id2": 722,
+      "similarity": 0.6512820512820512
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Miniature Golden Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 931,
+      "name2": "Golden Cocker Retriever",
+      "source2": "dogtime_breeds",
+      "id2": 311,
+      "similarity": 0.5
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Miniature Golden Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 931,
+      "name2": "Golden Border Retriever",
+      "source2": "wagwalking_breeds",
+      "id2": 679,
+      "similarity": 0.5115384615384615
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Miniature Irish Wolf Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 932,
+      "name2": "Miniature Schnauzer",
+      "source2": "akc_breeds",
+      "id2": 758,
+      "similarity": 0.5399999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Miniature Irish Wolf Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 932,
+      "name2": "Giant Irish Wolf Schnauzer",
+      "source2": "wagwalking_breeds",
+      "id2": 669,
+      "similarity": 0.6499999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Miniature Irish Wolf Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 932,
+      "name2": "Irish Wolf Schnauzer",
+      "source2": "wagwalking_breeds",
+      "id2": 779,
+      "similarity": 0.7249999999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Australian Shepterrier",
+      "source1": "wagwalking_breeds",
+      "id1": 940,
+      "name2": "Cairn Australian Shepterrier",
+      "source2": "wagwalking_breeds",
+      "id2": 338,
+      "similarity": 0.6071428571428572
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Mini Fo-Chon",
+      "source1": "wagwalking_breeds",
+      "id1": 945,
+      "name2": "Wire Fo-Chon",
+      "source2": "dogell_breeds",
+      "id2": 702,
+      "similarity": 0.575
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Fo-Chon",
+      "source1": "wagwalking_breeds",
+      "id1": 945,
+      "name2": "Toy Fo-Chon",
+      "source2": "dogell_breeds",
+      "id2": 745,
+      "similarity": 0.55
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Foxy Russell",
+      "source1": "wagwalking_breeds",
+      "id1": 951,
+      "name2": "Wire Foxy Russell",
+      "source2": "dogell_breeds",
+      "id2": 710,
+      "similarity": 0.5970588235294118
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Foxy Russell",
+      "source1": "wagwalking_breeds",
+      "id1": 951,
+      "name2": "Toy Foxy Russell",
+      "source2": "dogell_breeds",
+      "id2": 753,
+      "similarity": 0.5794117647058823
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Foxy Russell",
+      "source1": "wagwalking_breeds",
+      "id1": 951,
+      "name2": "Foxy Russell",
+      "source2": "wagwalking_breeds",
+      "id2": 618,
+      "similarity": 0.6784313725490195
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Mini Fo-Tzu",
+      "source1": "wagwalking_breeds",
+      "id1": 946,
+      "name2": "Wire Fo-Tzu",
+      "source2": "dogell_breeds",
+      "id2": 700,
+      "similarity": 0.5681818181818181
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Fo-Tzu",
+      "source1": "wagwalking_breeds",
+      "id1": 946,
+      "name2": "Toy Fo-Tzu",
+      "source2": "dogell_breeds",
+      "id2": 748,
+      "similarity": 0.5409090909090909
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Fo-Tzu",
+      "source1": "wagwalking_breeds",
+      "id1": 946,
+      "name2": "Fo-Tzu",
+      "source2": "wagwalking_breeds",
+      "id2": 613,
+      "similarity": 0.6303030303030303
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Fo-Tzu",
+      "source1": "wagwalking_breeds",
+      "id1": 946,
+      "name2": "Mini Fo-Chon",
+      "source2": "wagwalking_breeds",
+      "id2": 945,
+      "similarity": 0.55
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Fox Beagle",
+      "source1": "wagwalking_breeds",
+      "id1": 947,
+      "name2": "Wire Fox Beagle",
+      "source2": "dogell_breeds",
+      "id2": 704,
+      "similarity": 0.59
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Fox Beagle",
+      "source1": "wagwalking_breeds",
+      "id1": 947,
+      "name2": "Toy Fox Beagle",
+      "source2": "dogell_breeds",
+      "id2": 749,
+      "similarity": 0.57
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Foxie Doxie",
+      "source1": "wagwalking_breeds",
+      "id1": 948,
+      "name2": "Wire Foxie Doxie",
+      "source2": "dogell_breeds",
+      "id2": 699,
+      "similarity": 0.59375
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Foxie Doxie",
+      "source1": "wagwalking_breeds",
+      "id1": 948,
+      "name2": "Toy Foxie Doxie",
+      "source2": "dogell_breeds",
+      "id2": 750,
+      "similarity": 0.575
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Fox Pinscher",
+      "source1": "wagwalking_breeds",
+      "id1": 949,
+      "name2": "Toy Fox Pinscher",
+      "source2": "dogell_breeds",
+      "id2": 747,
+      "similarity": 0.5794117647058823
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Mini Fox Pinscher",
+      "source1": "wagwalking_breeds",
+      "id1": 949,
+      "name2": "Mini Fox Beagle",
+      "source2": "wagwalking_breeds",
+      "id2": 947,
+      "similarity": 0.5264705882352941
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Mini Foxy Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 950,
+      "name2": "Rat Terrier",
+      "source2": "chewy_breeds",
+      "id2": 632,
+      "similarity": 0.5071428571428571
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Foxy Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 950,
+      "name2": "Wire Foxy Rat Terrier",
+      "source2": "dogell_breeds",
+      "id2": 708,
+      "similarity": 0.6771428571428572
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Foxy Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 950,
+      "name2": "Toy Foxy Rat Terrier",
+      "source2": "dogell_breeds",
+      "id2": 758,
+      "similarity": 0.6628571428571428
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Foxy Rat Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 950,
+      "name2": "Foxy Rat Terrier",
+      "source2": "wagwalking_breeds",
+      "id2": 617,
+      "similarity": 0.7535714285714284
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Kerry Blue Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 952,
+      "name2": "Kerry Blue Schnauzer",
+      "source2": "wagwalking_breeds",
+      "id2": 825,
+      "similarity": 0.7649999999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini King Schnauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 953,
+      "name2": "King Schnauzer",
+      "source2": "wagwalking_breeds",
+      "id2": 831,
+      "similarity": 0.687719298245614
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Mini Scottish Fox Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 955,
+      "name2": "Scottish Terrier",
+      "source2": "chewy_breeds",
+      "id2": 640,
+      "similarity": 0.542
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Mini Scottish Fox Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 955,
+      "name2": "Welsh Mini Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 674,
+      "similarity": 0.588
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Mini Scottish Fox Terrier",
+      "source1": "wagwalking_breeds",
+      "id1": 955,
+      "name2": "Wire Scottish Fox Terrier",
+      "source2": "dogell_breeds",
+      "id2": 717,
+      "similarity": 0.6839999999999999
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Mini St. Bernard",
+      "source1": "wagwalking_breeds",
+      "id1": 956,
+      "name2": "St. Bernard",
+      "source2": "dogell_breeds",
+      "id2": 46,
+      "similarity": 0.6666666666666666
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mini Wire Hair Snauzer",
+      "source1": "wagwalking_breeds",
+      "id1": 957,
+      "name2": "Wire Hair Snauzer",
+      "source2": "dogell_breeds",
+      "id2": 712,
+      "similarity": 0.7568181818181817
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Min Pin Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 961,
+      "name2": "Min Pin Frise",
+      "source2": "wagwalking_breeds",
+      "id2": 960,
+      "similarity": 0.5187499999999999
+    },
+    "decision": "RELATED",
+    "reasoning": "RELATED"
+  },
+  {
+    "match": {
+      "name1": "Mountain View Cur",
+      "source1": "wagwalking_breeds",
+      "id1": 969,
+      "name2": "Mountain Cur",
+      "source2": "akc_breeds",
+      "id2": 759,
+      "similarity": 0.6784313725490195
+    },
+    "decision": "SAME",
+    "reasoning": "SAME"
+  },
+  {
+    "match": {
+      "name1": "Murray River Curly Coated Retriever",
+      "source1": "wagwalking_breeds",
+      "id1": 975,
+      "name2": "Curly-Coated Retriever",
+      "source2": "akc_breeds",
+      "id2": 691,
+      "similarity": 0.6085714285714285
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Muscle Mastiff",
+      "source1": "wagwalking_breeds",
+      "id1": 976,
+      "name2": "Mastiff",
+      "source2": "akc_breeds",
+      "id2": 755,
+      "similarity": 0.5
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  },
+  {
+    "match": {
+      "name1": "Native American Shepherd",
+      "source1": "wagwalking_breeds",
+      "id1": 977,
+      "name2": "Miniature American Shepherd",
+      "source2": "akc_breeds",
+      "id2": 756,
+      "similarity": 0.5944444444444444
+    },
+    "decision": "DIFFERENT",
+    "reasoning": "DIFFERENT"
+  }
+]
