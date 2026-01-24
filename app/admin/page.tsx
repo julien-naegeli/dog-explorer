@@ -2,7 +2,7 @@ import sourcesJson from "@/data/scrape/sources.json";
 import progressJson from "@/data/scrape/progress.json";
 import Link from "next/link";
 import { SourcesArraySchema, ProgressMapSchema } from "@/data/scrape-schema";
-import { Palette } from "lucide-react";
+import { Palette, Map, PenTool } from "lucide-react";
 
 const SOURCES = SourcesArraySchema.parse(sourcesJson);
 const PROGRESS = ProgressMapSchema.parse(progressJson);
@@ -38,6 +38,20 @@ export default function AdminPage() {
           >
             <Palette className="w-4 h-4" />
             <span>Activity Icons</span>
+          </Link>
+          <Link
+            href="/test-exercise-maps"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border bg-muted/50 hover:bg-muted transition-colors"
+          >
+            <Map className="w-4 h-4" />
+            <span>Exercise Maps</span>
+          </Link>
+          <Link
+            href="/test-sketches"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border bg-muted/50 hover:bg-muted transition-colors"
+          >
+            <PenTool className="w-4 h-4" />
+            <span>Sketches</span>
           </Link>
         </div>
       </section>
