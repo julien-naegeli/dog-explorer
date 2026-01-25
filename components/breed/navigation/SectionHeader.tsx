@@ -11,7 +11,7 @@ import {
   Scissors, 
   Home, 
   Stethoscope, 
-  Award
+  BookOpen
 } from "lucide-react";
 import type { ReactNode } from "react";
 
@@ -49,9 +49,9 @@ export const SECTION_CONFIG: Record<string, { title: string; icon: React.ReactNo
     title: "Lifestyle", 
     icon: <Home className="w-5 h-5" />
   },
-  skills: { 
-    title: "Skills & Capabilities", 
-    icon: <Award className="w-5 h-5" />
+  resources: { 
+    title: "Resources & Information", 
+    icon: <BookOpen className="w-5 h-5" />
   },
 };
 

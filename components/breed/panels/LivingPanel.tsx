@@ -15,6 +15,8 @@ import {
   Fence,
   Droplets,
   Wind,
+  Rabbit,
+  Shield,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { Breed } from "../shared/types";
@@ -279,10 +281,12 @@ export default function LivingPanel({ breed, className }: LivingPanelProps) {
   const hasHouseholdFactors = breed.rating_drooling_level || 
     breed.rating_stinkiness || breed.rating_tolerates_being_alone;
 
-  const hasBehavioralRatings = breed.rating_barking_level || breed.rating_wanderlust ||
-    breed.rating_territorial;
+  // Instincts & Behavior includes both behavioral traits and natural instincts
+  const hasInstinctsAndBehavior = breed.rating_barking_level != null || 
+    breed.rating_wanderlust != null || breed.rating_territorial != null ||
+    breed.rating_prey_drive != null || breed.rating_watchdog_instinct != null;
 
-  const hasBottomSection = hasLivingConditions || hasBehavioralRatings || hasHouseholdFactors;
+  const hasBottomSection = hasLivingConditions || hasInstinctsAndBehavior || hasHouseholdFactors;
   const hasSecondaryRow = hasWeatherRatings || breed.text_living_needs;
 
   const hasContent = hasBottomSection || hasSecondaryRow;
@@ -293,7 +297,7 @@ export default function LivingPanel({ breed, className }: LivingPanelProps) {
     <div ref={sectionRef} className={cn("space-y-4", className)}>
       {/* Main Environment Card */}
       <div 
-        className="relative rounded-2xl overflow-hidden"
+        className="relative rounded-2xl overflow-hidden min-h-[400px]"
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
       >
@@ -468,9 +472,26 @@ export default function LivingPanel({ breed, className }: LivingPanelProps) {
                         </CompactSection>
                       )}
 
-                      {/* Behavioral Traits */}
-                      {hasBehavioralRatings && (
-                        <CompactSection title="Behavioral Traits">
+                      {/* Instincts & Behavior */}
+                      {hasInstinctsAndBehavior && (
+                        <CompactSection title="Instincts & Behavior">
+                          {breed.rating_prey_drive != null && (
+                            <RatingRow
+                              icon={<Rabbit className="w-4 h-4" />}
+                              label="Prey Drive"
+                              value={breed.rating_prey_drive}
+                              variant="dynamic"
+                              invert
+                            />
+                          )}
+                          {breed.rating_watchdog_instinct != null && (
+                            <RatingRow
+                              icon={<Shield className="w-4 h-4" />}
+                              label="Watchdog Instinct"
+                              value={breed.rating_watchdog_instinct}
+                              variant="dynamic"
+                            />
+                          )}
                           {breed.rating_barking_level != null && (
                             <RatingRow
                               icon={<Volume2 className="w-4 h-4" />}
@@ -578,6 +599,7 @@ export default function LivingPanel({ breed, className }: LivingPanelProps) {
           )}
         </motion.div>
       )}
+
     </div>
   );
 }
