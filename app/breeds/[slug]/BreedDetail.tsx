@@ -24,7 +24,6 @@ import ExercisePanel from "@/components/breed/panels/ExercisePanel";
 import HealthPanel from "@/components/breed/panels/HealthPanel";
 import GroomingPanel from "@/components/breed/panels/GroomingPanel";
 import LivingPanel from "@/components/breed/panels/LivingPanel";
-import CapabilitiesPanel from "@/components/breed/panels/CapabilitiesPanel";
 import ResourcesFooter from "@/components/breed/panels/ResourcesFooter";
 
 // Zone components for unified gradients
@@ -320,18 +319,13 @@ export default function BreedDetail({ breed, similarBreeds = [], parentBreedData
             <LivingPanel breed={breed} />
           </section>
 
-          {/* Skills & Capabilities Section */}
+          {/* Resources Section */}
           <section 
-            id="skills" 
-            ref={registerSectionRef("skills")}
+            id="resources" 
+            ref={registerSectionRef("resources")}
             className="scroll-mt-24 mt-16 pt-8 border-t border-border/30"
           >
-            <SectionHeader sectionKey="skills" />
-            <CapabilitiesPanel breed={breed} />
-          </section>
-
-          {/* Resources Footer */}
-          <section className="mt-16 pt-8 border-t border-border/30">
+            <SectionHeader sectionKey="resources" />
             <ResourcesFooter breed={breed} />
           </section>
         </main>

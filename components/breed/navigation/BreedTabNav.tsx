@@ -14,7 +14,7 @@ import {
   Stethoscope, 
   Scissors, 
   Home, 
-  Award
+  BookOpen
 } from "lucide-react";
 
 export interface TabConfig {
@@ -32,7 +32,7 @@ export const BREED_TABS: TabConfig[] = [
   { key: "health", label: "Health", icon: <Stethoscope className="w-4 h-4" /> },
   { key: "grooming", label: "Grooming", icon: <Scissors className="w-4 h-4" /> },
   { key: "living", label: "Lifestyle", icon: <Home className="w-4 h-4" /> },
-  { key: "skills", label: "Skills", icon: <Award className="w-4 h-4" /> },
+  { key: "resources", label: "Resources", icon: <BookOpen className="w-4 h-4" /> },
 ];
 
 interface BreedTabNavProps {

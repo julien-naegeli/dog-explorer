@@ -10,8 +10,6 @@ import {
   Building2, 
   ShoppingBag,
   Star,
-  HelpCircle,
-  ExternalLink,
   Users
 } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -27,13 +25,14 @@ export default function ResourcesFooter({ breed, className }: ResourcesFooterPro
   const hasPricing = breed.price_range_min || breed.price_range_max;
   const hasPopularity = breed.popularity_rank || breed.popularity_level;
   const hasRecognition = breed.kennel_club_recognition && breed.kennel_club_recognition.length > 0;
+  const hasKennelClubGroups = breed.akc_group || breed.fci_group || breed.ukc_group;
   const hasResources = breed.rescue_groups || breed.breed_organizations;
   const hasBuyerInfo = breed.buyer_considerations;
   const hasVulnerable = breed.is_vulnerable_breed;
   const hasCommunityRating = breed.community_rating;
 
   // Check if we have any resources to show
-  const hasAnyData = hasPricing || hasPopularity || hasRecognition || 
+  const hasAnyData = hasPricing || hasPopularity || hasRecognition || hasKennelClubGroups ||
     hasResources || hasBuyerInfo || hasVulnerable || hasCommunityRating;
 
   if (!hasAnyData) return null;
@@ -44,13 +43,6 @@ export default function ResourcesFooter({ breed, className }: ResourcesFooterPro
       animate={{ opacity: 1, y: 0 }}
       className={cn("space-y-6", className)}
     >
-      <h2 className="text-2xl font-display font-bold flex items-center gap-3">
-        <div className="p-2 rounded-lg bg-primary/10">
-          <HelpCircle className="w-6 h-6 text-primary" />
-        </div>
-        Resources & Information
-      </h2>
-
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {/* Price Range */}
         {hasPricing && (
@@ -189,8 +181,54 @@ export default function ResourcesFooter({ breed, className }: ResourcesFooterPro
         )}
       </div>
 
-      {/* Kennel Club Recognition */}
-      {hasRecognition && (
+      {/* Kennel Club Recognition - Detailed Groups */}
+      {hasKennelClubGroups && (
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.3 }}
+        >
+          <Card className="border-0 shadow-soft">
+            <CardHeader className="pb-2">
+              <CardTitle className="flex items-center gap-2 text-lg font-display">
+                <Award className="w-5 h-5 text-primary" />
+                Kennel Club Recognition
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="pt-4">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                {breed.akc_group && (
+                  <KennelClubBadge 
+                    club="AKC" 
+                    fullName="American Kennel Club"
+                    group={breed.akc_group}
+                    color="var(--rating-3)"
+                  />
+                )}
+                {breed.fci_group && (
+                  <KennelClubBadge 
+                    club="FCI" 
+                    fullName="Fédération Cynologique"
+                    group={breed.fci_group}
+                    color="var(--rating-2)"
+                  />
+                )}
+                {breed.ukc_group && (
+                  <KennelClubBadge 
+                    club="UKC" 
+                    fullName="United Kennel Club"
+                    group={breed.ukc_group}
+                    color="var(--rating-4)"
+                  />
+                )}
+              </div>
+            </CardContent>
+          </Card>
+        </motion.div>
+      )}
+
+      {/* Kennel Club Recognition - Simple List (fallback) */}
+      {hasRecognition && !hasKennelClubGroups && (
         <motion.div
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
@@ -295,6 +333,41 @@ export default function ResourcesFooter({ breed, className }: ResourcesFooterPro
           </Card>
         </motion.div>
       )}
+    </motion.div>
+  );
+}
+
+// Kennel Club Badge Component
+function KennelClubBadge({
+  club,
+  fullName,
+  group,
+  color,
+}: {
+  club: string;
+  fullName: string;
+  group: string;
+  color: string;
+}) {
+  return (
+    <motion.div
+      whileHover={{ scale: 1.02 }}
+      className="p-4 rounded-xl border-2 transition-all"
+      style={{
+        borderColor: color,
+        backgroundColor: `color-mix(in oklch, ${color} 8%, transparent)`,
+      }}
+    >
+      <div className="flex items-center gap-2 mb-2">
+        <span 
+          className="px-2 py-0.5 rounded text-xs font-bold"
+          style={{ backgroundColor: color, color: 'white' }}
+        >
+          {club}
+        </span>
+      </div>
+      <p className="text-xs text-muted-foreground mb-1">{fullName}</p>
+      <p className="font-semibold text-sm">{group}</p>
     </motion.div>
   );
 }
