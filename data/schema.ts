@@ -316,7 +316,16 @@ export const BreedSchema = z.object({
   
   // Lifestyle & Status
   is_vulnerable_breed: z.boolean().nullable(),
-  living_environment: z.string().nullable(), // "town", "country", "either"
+  living_environment: z.string().nullable(), // Legacy field: "town", "country", "either" (kept for reference)
+  
+  // Normalized living environment fields
+  living_suitable_urban: z.boolean().nullable(),    // Can live in urban/apartment environment
+  living_suitable_suburban: z.boolean().nullable(), // Can live in suburban environment with yard
+  living_suitable_rural: z.boolean().nullable(),    // Can live in rural/country environment
+  living_ideal_urban: z.boolean().nullable(),       // Urban/apartment is ideal for this breed
+  living_ideal_suburban: z.boolean().nullable(),    // Suburban is ideal for this breed
+  living_ideal_rural: z.boolean().nullable(),       // Rural/country is ideal for this breed
+  living_environment_source: z.enum(['parsed', 'inferred_from_ratings', 'manual']).nullable(),
   
   // Resources & Links
   health_statement_url: z.string().nullable(),
@@ -410,7 +419,6 @@ export type CoatType = z.infer<typeof CoatTypeSchema>;
 export type CoatTextureValue = z.infer<typeof CoatTextureValueSchema>;
 export type CoatTexture = z.infer<typeof CoatTextureSchema>;
 export type BreedType = z.infer<typeof BreedTypeSchema>;
-export type CanonicalActivity = z.infer<typeof CanonicalActivitySchema>;
 export type Image = z.infer<typeof ImageSchema>;
 export type SourceReference = z.infer<typeof SourceReferenceSchema>;
 export type PhysicalStandard = z.infer<typeof PhysicalStandardSchema>;
@@ -566,6 +574,13 @@ export const emptyBreed: Partial<Breed> = {
   rating_weight_gain_tendency: null,
   is_vulnerable_breed: null,
   living_environment: null,
+  living_suitable_urban: null,
+  living_suitable_suburban: null,
+  living_suitable_rural: null,
+  living_ideal_urban: null,
+  living_ideal_suburban: null,
+  living_ideal_rural: null,
+  living_environment_source: null,
   health_statement_url: null,
   rescue_groups: null,
   breed_organizations: null,

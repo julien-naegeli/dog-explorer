@@ -344,13 +344,14 @@ async function fetchSourceData(
     
     for (const row of data) {
       const record: Record<string, unknown> = {};
+      const rowData = row as unknown as Record<string, unknown>;
       for (const field of fields) {
-        if (row[field] !== null && row[field] !== undefined) {
-          record[field] = row[field];
+        if (rowData[field] !== null && rowData[field] !== undefined) {
+          record[field] = rowData[field];
         }
       }
       if (Object.keys(record).length > 0) {
-        map.set(row.id, record);
+        map.set(rowData.id as number, record);
       }
     }
   }
