@@ -46,7 +46,7 @@ export const SECTION_CONFIG: Record<string, { title: string; icon: React.ReactNo
     icon: <Scissors className="w-5 h-5" />
   },
   living: { 
-    title: "Living & Ownership", 
+    title: "Lifestyle", 
     icon: <Home className="w-5 h-5" />
   },
   skills: { 

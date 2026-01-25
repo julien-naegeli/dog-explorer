@@ -81,7 +81,7 @@ import {
 } from "@phosphor-icons/react";
 
 // HugeIcons
-import { HugeiconsIcon } from "@hugeicons/react";
+import { HugeiconsIcon, type IconSvgElement } from "@hugeicons/react";
 import {
   FrisbeeIcon,
   YogaBallIcon,
@@ -98,11 +98,16 @@ import {
   AirplaneTakeOff02Icon,
 } from "@hugeicons/core-free-icons";
 
-// Type for our icon components
-type IconComponent = ComponentType<{ className?: string; size?: number }>;
+// Type for our icon components (supports Lucide, Phosphor, and HugeIcons props)
+type IconComponent = ComponentType<{ 
+  className?: string; 
+  size?: number;
+  weight?: "bold" | "regular" | "light" | "thin" | "fill" | "duotone";
+  strokeWidth?: number;
+}>;
 
 // Wrapper for HugeIcons to normalize the API
-function createHugeIconWrapper(iconData: object) {
+function createHugeIconWrapper(iconData: IconSvgElement) {
   return function HugeIconWrapper({ className, size = 16 }: { className?: string; size?: number }) {
     return (
       <HugeiconsIcon

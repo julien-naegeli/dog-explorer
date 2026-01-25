@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { Home } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { Breed } from "../shared/types";
 
@@ -129,67 +128,6 @@ function MetricCard({
 
       {/* Meter (optional) */}
       {meter}
-    </motion.div>
-  );
-}
-
-// ============================================================================
-// ProfessionalGroomingCard - Same size as MetricCard
-// ============================================================================
-
-function ProfessionalGroomingCard({
-  needsProfessional,
-  className,
-}: {
-  needsProfessional: boolean | null;
-  className?: string;
-}) {
-  if (needsProfessional === null) return null;
-
-  const isYes = needsProfessional;
-
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 16 }}
-      animate={{ opacity: 1, y: 0 }}
-      whileHover={{ y: -2 }}
-      transition={{ duration: 0.4 }}
-      className={cn(
-        "relative p-5 rounded-2xl",
-        "bg-gradient-to-br from-card to-rose-500/5",
-        "border-0 shadow-soft",
-        "transition-shadow hover:shadow-md",
-        className
-      )}
-    >
-      {/* Header: Icon + Title/Subtitle */}
-      <div className="flex items-center gap-3 mb-4">
-        {isYes ? (
-          <ThiingsIcon name="barber-shop" size={36} className="opacity-90" />
-        ) : (
-          <Home className="w-9 h-9 text-emerald-600 dark:text-emerald-400" />
-        )}
-        <div>
-          <p className="font-semibold text-sm text-foreground leading-tight">
-            Professional Grooming
-          </p>
-          <p className="text-xs text-muted-foreground leading-tight">
-            {isYes ? "Salon visits recommended" : "Can be done at home"}
-          </p>
-        </div>
-      </div>
-
-      {/* Primary Value */}
-      <p
-        className={cn(
-          "font-display font-semibold text-xl",
-          isYes
-            ? "text-rose-600 dark:text-rose-400"
-            : "text-emerald-700 dark:text-emerald-400"
-        )}
-      >
-        {isYes ? "Recommended" : "Not Required"}
-      </p>
     </motion.div>
   );
 }
@@ -324,8 +262,11 @@ export default function GroomingPanel({ breed, className }: GroomingPanelProps) 
 
           {/* Professional Grooming Card */}
           {hasProfessionalGrooming && (
-            <ProfessionalGroomingCard
-              needsProfessional={breed.needs_professional_grooming}
+            <MetricCard
+              iconName="barber-shop"
+              label="Professional Grooming"
+              subtitle={breed.needs_professional_grooming ? "Salon visits recommended" : "Can be done at home"}
+              value={breed.needs_professional_grooming ? "Recommended" : "Not Required"}
               className="flex-1"
             />
           )}

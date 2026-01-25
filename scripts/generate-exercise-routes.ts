@@ -130,6 +130,7 @@ async function generateRoutes() {
     startPoint: [number, number];
     endPoint: [number, number];
     distanceMeters: number;
+    zoom: number;
   }> = {};
   
   for (const config of ROUTE_CONFIGS) {
@@ -162,7 +163,7 @@ async function generateRoutes() {
         startPoint: coordinates[0],
         endPoint: coordinates[coordinates.length - 1],
         distanceMeters: distance,
-        zoom: config.zoom,
+        zoom: config.zoom ?? 13,
       };
       
     } catch (error) {

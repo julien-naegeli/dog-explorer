@@ -31,7 +31,7 @@ export const BREED_TABS: TabConfig[] = [
   { key: "exercise", label: "Exercise", icon: <Dumbbell className="w-4 h-4" /> },
   { key: "health", label: "Health", icon: <Stethoscope className="w-4 h-4" /> },
   { key: "grooming", label: "Grooming", icon: <Scissors className="w-4 h-4" /> },
-  { key: "living", label: "Living", icon: <Home className="w-4 h-4" /> },
+  { key: "living", label: "Lifestyle", icon: <Home className="w-4 h-4" /> },
   { key: "skills", label: "Skills", icon: <Award className="w-4 h-4" /> },
 ];
 

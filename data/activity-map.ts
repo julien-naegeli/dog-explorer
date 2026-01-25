@@ -360,7 +360,6 @@ export const ACTIVITY_NORMALIZATION: Record<string, CanonicalActivity> = {
   "Trail Running": "running",
   "Running off-leash": "running",
   "Running in open spaces": "running",
-  "Running in snow": "running",
   "Running in cold weather": "running",
   
   // hiking
